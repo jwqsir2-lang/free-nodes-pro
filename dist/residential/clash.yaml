@@ -4,7 +4,27 @@ log-level: warning
 external-controller: 127.0.0.1:9090
 ipv6: false
 proxies:
-- name: 🇺🇸 US 🇺🇸US-https53
+- name: 🇺🇸 US 美国 018
+  type: vmess
+  network: http
+  server: 192.204.58.87
+  port: 52080
+  uuid: 700dc5c3-9b7b-4ac8-8ee5-010ca3d03789
+  skip-cert-verify: true
+  tls: false
+  udp: true
+  alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - mmsc.vnet.mobi
+    method: GET
+    path:
+    - /3x
+  iptype: jk
+  country_code: US
+- name: 🇺🇸 US 🇺🇸US-https63
   type: http
   server: 73.97.247.195
   port: 443
@@ -14,7 +34,21 @@ proxies:
   servername: 73.97.247.195
   iptype: jk
   country_code: US
-- name: 🇫🇷 FR 🇫🇷FR-https9
+- name: 🇸🇪 SE 瑞士 002
+  type: vless
+  network: grpc
+  server: 138.124.86.230
+  port: 48115
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  servername: 138-124-86-230.sslip.io
+  tls: true
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+  udp: false
+  iptype: jk
+  country_code: SE
+- name: 🇫🇷 FR 🇫🇷FR-https6
   type: http
   server: 82.66.57.57
   port: 443
@@ -24,7 +58,17 @@ proxies:
   servername: 82.66.57.57
   iptype: jk
   country_code: FR
-- name: 🇱🇻 LV LV-https8
+- name: 🇱🇻 LV 🇺🇸US-https7|T#2
+  type: http
+  server: 185.219.159.109
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 185.219.159.109
+  iptype: jk
+  country_code: LV
+- name: 🇱🇻 LV LV-https14
   type: http
   server: 89.111.27.218
   port: 443
@@ -34,6 +78,66 @@ proxies:
   servername: 89.111.27.218
   iptype: jk
   country_code: LV
+- name: 🇱🇻 LV 🇺🇸US-https4|T#7
+  type: http
+  server: 185.219.159.110
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 185.219.159.110
+  iptype: jk
+  country_code: LV
+- name: 🇱🇻 LV 🇺🇸US-https3|T#8
+  type: http
+  server: 185.219.159.61
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 185.219.159.61
+  iptype: jk
+  country_code: LV
+- name: 🇱🇻 LV 🇺🇸US-https9|T
+  type: http
+  server: 185.219.159.84
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 185.219.159.84
+  iptype: jk
+  country_code: LV
+- name: 🇱🇻 LV 🇺🇸US-https8|T
+  type: http
+  server: 185.219.159.89
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 185.219.159.89
+  iptype: jk
+  country_code: LV
+- name: 🇱🇻 LV 🇺🇸US-https6|T#2
+  type: http
+  server: 185.219.159.133
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 185.219.159.133
+  iptype: jk
+  country_code: LV
+- name: 🇫🇷 FR 🇫🇷FR-https24
+  type: http
+  server: 45.13.104.49
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 45.13.104.49
+  iptype: jk
+  country_code: FR
 - name: 🇷🇺 RU 🇷🇺RU-https1
   type: http
   server: 91.246.116.84
@@ -44,36 +148,6 @@ proxies:
   servername: 91.246.116.84
   iptype: jk
   country_code: RU
-- name: 🇿🇦 ZA 🇺🇸US-https1|T#123
-  type: http
-  server: 198.54.223.176
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 198.54.223.176
-  iptype: jk
-  country_code: ZA
-- name: 🇳🇦 NA NA-https1
-  type: http
-  server: 41.205.129.179
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 41.205.129.179
-  iptype: jk
-  country_code: NA
-- name: 🇫🇷 FR 🇫🇷FR-https28
-  type: http
-  server: 45.13.104.49
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 45.13.104.49
-  iptype: jk
-  country_code: FR
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -81,39 +155,54 @@ proxy-groups:
   - ⚡ 精选速度
   - ♻️ 自动测速
   - DIRECT
-  - 🇺🇸 US 🇺🇸US-https53
-  - 🇫🇷 FR 🇫🇷FR-https9
-  - 🇱🇻 LV LV-https8
+  - 🇺🇸 US 美国 018
+  - 🇺🇸 US 🇺🇸US-https63
+  - 🇸🇪 SE 瑞士 002
+  - 🇫🇷 FR 🇫🇷FR-https6
+  - 🇱🇻 LV 🇺🇸US-https7|T#2
+  - 🇱🇻 LV LV-https14
+  - 🇱🇻 LV 🇺🇸US-https4|T#7
+  - 🇱🇻 LV 🇺🇸US-https3|T#8
+  - 🇱🇻 LV 🇺🇸US-https9|T
+  - 🇱🇻 LV 🇺🇸US-https8|T
+  - 🇱🇻 LV 🇺🇸US-https6|T#2
+  - 🇫🇷 FR 🇫🇷FR-https24
   - 🇷🇺 RU 🇷🇺RU-https1
-  - 🇿🇦 ZA 🇺🇸US-https1|T#123
-  - 🇳🇦 NA NA-https1
-  - 🇫🇷 FR 🇫🇷FR-https28
 - name: ⚡ 精选速度
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸 US 🇺🇸US-https53
-  - 🇫🇷 FR 🇫🇷FR-https9
-  - 🇱🇻 LV LV-https8
-  - 🇷🇺 RU 🇷🇺RU-https1
-  - 🇿🇦 ZA 🇺🇸US-https1|T#123
-  - 🇳🇦 NA NA-https1
-  - 🇫🇷 FR 🇫🇷FR-https28
+  - 🇺🇸 US 美国 018
+  - 🇺🇸 US 🇺🇸US-https63
+  - 🇸🇪 SE 瑞士 002
+  - 🇫🇷 FR 🇫🇷FR-https6
+  - 🇱🇻 LV 🇺🇸US-https7|T#2
+  - 🇱🇻 LV LV-https14
+  - 🇱🇻 LV 🇺🇸US-https4|T#7
+  - 🇱🇻 LV 🇺🇸US-https3|T#8
+  - 🇱🇻 LV 🇺🇸US-https9|T
+  - 🇱🇻 LV 🇺🇸US-https8|T
 - name: ♻️ 自动测速
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸 US 🇺🇸US-https53
-  - 🇫🇷 FR 🇫🇷FR-https9
-  - 🇱🇻 LV LV-https8
+  - 🇺🇸 US 美国 018
+  - 🇺🇸 US 🇺🇸US-https63
+  - 🇸🇪 SE 瑞士 002
+  - 🇫🇷 FR 🇫🇷FR-https6
+  - 🇱🇻 LV 🇺🇸US-https7|T#2
+  - 🇱🇻 LV LV-https14
+  - 🇱🇻 LV 🇺🇸US-https4|T#7
+  - 🇱🇻 LV 🇺🇸US-https3|T#8
+  - 🇱🇻 LV 🇺🇸US-https9|T
+  - 🇱🇻 LV 🇺🇸US-https8|T
+  - 🇱🇻 LV 🇺🇸US-https6|T#2
+  - 🇫🇷 FR 🇫🇷FR-https24
   - 🇷🇺 RU 🇷🇺RU-https1
-  - 🇿🇦 ZA 🇺🇸US-https1|T#123
-  - 🇳🇦 NA NA-https1
-  - 🇫🇷 FR 🇫🇷FR-https28
 - name: 🤖 ChatGPT
   type: select
   proxies:
