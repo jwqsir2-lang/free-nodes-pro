@@ -1,6 +1,6 @@
 [
   {
-    "tag": "🇺🇸 US 🇺🇸US-https10",
+    "tag": "🇺🇸 US 🇺🇸US-https15",
     "type": "http",
     "server": "74.103.66.18",
     "server_port": 443,
@@ -11,13 +11,46 @@
     }
   },
   {
-    "tag": "🇺🇸 US 🇺🇸US-https57",
+    "tag": "🇺🇸 US 🇺🇸US-https24",
+    "type": "http",
+    "server": "173.42.49.102",
+    "server_port": 8090,
+    "tls": {
+      "enabled": true,
+      "server_name": "173.42.49.102",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇫🇷 FR 🇫🇷FR-https6",
+    "type": "http",
+    "server": "130.180.211.56",
+    "server_port": 443,
+    "tls": {
+      "enabled": true,
+      "server_name": "130.180.211.56",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇺🇸 US 🇺🇸US-https83",
     "type": "http",
     "server": "73.97.247.195",
     "server_port": 443,
     "tls": {
       "enabled": true,
       "server_name": "73.97.247.195",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇺🇸 US 🇺🇸US-https1|T#179",
+    "type": "http",
+    "server": "50.76.211.251",
+    "server_port": 8090,
+    "tls": {
+      "enabled": true,
+      "server_name": "50.76.211.251",
       "insecure": true
     }
   },
@@ -33,18 +66,7 @@
     }
   },
   {
-    "tag": "🇩🇪 DE 🇺🇸US-https1|T#27",
-    "type": "http",
-    "server": "198.40.90.50",
-    "server_port": 443,
-    "tls": {
-      "enabled": true,
-      "server_name": "198.40.90.50",
-      "insecure": true
-    }
-  },
-  {
-    "tag": "🇪🇸 ES 🇪🇸ES-https2",
+    "tag": "🇪🇸 ES 🇪🇸ES-https1",
     "type": "http",
     "server": "188.77.69.184",
     "server_port": 443,
@@ -55,18 +77,18 @@
     }
   },
   {
-    "tag": "🇩🇪 DE 🇩🇪DE-https15",
+    "tag": "🇩🇪 DE 🇺🇸US-https1|T#26",
     "type": "http",
-    "server": "193.203.16.6",
+    "server": "198.40.90.50",
     "server_port": 443,
     "tls": {
       "enabled": true,
-      "server_name": "193.203.16.6",
+      "server_name": "198.40.90.50",
       "insecure": true
     }
   },
   {
-    "tag": "🇫🇷 FR 🇫🇷FR-https7",
+    "tag": "🇫🇷 FR 🇫🇷FR-https9",
     "type": "http",
     "server": "82.66.235.221",
     "server_port": 443,
@@ -77,7 +99,40 @@
     }
   },
   {
-    "tag": "🇩🇪 DE 🇩🇪DE-https16",
+    "tag": "🇩🇪 DE 🇩🇪DE-https23",
+    "type": "http",
+    "server": "193.203.16.6",
+    "server_port": 443,
+    "tls": {
+      "enabled": true,
+      "server_name": "193.203.16.6",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇫🇷 FR 🇫🇷FR-https10",
+    "type": "http",
+    "server": "80.124.109.22",
+    "server_port": 8090,
+    "tls": {
+      "enabled": true,
+      "server_name": "80.124.109.22",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇺🇸 US 🇺🇸US-https85",
+    "type": "http",
+    "server": "24.142.229.178",
+    "server_port": 8090,
+    "tls": {
+      "enabled": true,
+      "server_name": "24.142.229.178",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇩🇪 DE 🇩🇪DE-https24",
     "type": "http",
     "server": "217.237.171.227",
     "server_port": 443,
@@ -88,24 +143,13 @@
     }
   },
   {
-    "tag": "🇩🇪 DE 🇺🇸US-https1|T#70",
+    "tag": "🇨🇷 CR CR-https3",
     "type": "http",
-    "server": "176.94.74.21",
-    "server_port": 443,
+    "server": "190.113.112.147",
+    "server_port": 4443,
     "tls": {
       "enabled": true,
-      "server_name": "176.94.74.21",
-      "insecure": true
-    }
-  },
-  {
-    "tag": "🇮🇹 IT 🇮🇹IT-https2",
-    "type": "http",
-    "server": "195.231.110.164",
-    "server_port": 443,
-    "tls": {
-      "enabled": true,
-      "server_name": "195.231.110.164",
+      "server_name": "190.113.112.147",
       "insecure": true
     }
   },
@@ -121,7 +165,18 @@
     }
   },
   {
-    "tag": "🇩🇰 DK 🇺🇸US-https1|T#17",
+    "tag": "🇫🇷 FR 🇫🇷FR-https15",
+    "type": "http",
+    "server": "83.172.143.53",
+    "server_port": 4443,
+    "tls": {
+      "enabled": true,
+      "server_name": "83.172.143.53",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇩🇰 DK 🇺🇸US-https1|T#16",
     "type": "http",
     "server": "87.238.253.66",
     "server_port": 443,
@@ -132,7 +187,18 @@
     }
   },
   {
-    "tag": "🇸🇰 SK SK-https2",
+    "tag": "🇩🇪 DE 🇺🇸US-https1|T#68",
+    "type": "http",
+    "server": "176.94.74.21",
+    "server_port": 443,
+    "tls": {
+      "enabled": true,
+      "server_name": "176.94.74.21",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇸🇰 SK SK-https1",
     "type": "http",
     "server": "195.146.134.204",
     "server_port": 443,
@@ -143,13 +209,79 @@
     }
   },
   {
-    "tag": "🇨🇷 CR CR-https3",
+    "tag": "🇨🇷 CR CR-https4",
     "type": "http",
     "server": "138.118.81.189",
     "server_port": 443,
     "tls": {
       "enabled": true,
       "server_name": "138.118.81.189",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇭🇺 HU 🇭🇺HU-https4",
+    "type": "http",
+    "server": "193.226.205.54",
+    "server_port": 443,
+    "tls": {
+      "enabled": true,
+      "server_name": "193.226.205.54",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇮🇹 IT 🇮🇹IT-https2",
+    "type": "http",
+    "server": "195.231.110.164",
+    "server_port": 443,
+    "tls": {
+      "enabled": true,
+      "server_name": "195.231.110.164",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇫🇷 FR 🇫🇷FR-https22",
+    "type": "http",
+    "server": "80.15.99.54",
+    "server_port": 8090,
+    "tls": {
+      "enabled": true,
+      "server_name": "80.15.99.54",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇺🇸 US 🇺🇸US-https86",
+    "type": "http",
+    "server": "184.188.139.2",
+    "server_port": 8090,
+    "tls": {
+      "enabled": true,
+      "server_name": "184.188.139.2",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇩🇪 DE 🇩🇪DE-https35",
+    "type": "http",
+    "server": "217.92.132.233",
+    "server_port": 443,
+    "tls": {
+      "enabled": true,
+      "server_name": "217.92.132.233",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇫🇷 FR 🇫🇷FR-https23",
+    "type": "http",
+    "server": "45.13.104.49",
+    "server_port": 443,
+    "tls": {
+      "enabled": true,
+      "server_name": "45.13.104.49",
       "insecure": true
     }
   },
@@ -165,57 +297,46 @@
     }
   },
   {
-    "tag": "🇱🇻 LV LV-https2",
+    "tag": "🇺🇸 US 🇺🇸US-https96",
     "type": "http",
-    "server": "89.111.31.249",
-    "server_port": 443,
+    "server": "98.101.229.212",
+    "server_port": 8090,
     "tls": {
       "enabled": true,
-      "server_name": "89.111.31.249",
+      "server_name": "98.101.229.212",
       "insecure": true
     }
   },
   {
-    "tag": "🇱🇻 LV 🇺🇸US-https1|T#24",
+    "tag": "🇱🇻 LV LV-https2",
     "type": "http",
-    "server": "185.219.159.16",
+    "server": "89.111.28.75",
     "server_port": 443,
     "tls": {
       "enabled": true,
-      "server_name": "185.219.159.16",
+      "server_name": "89.111.28.75",
       "insecure": true
     }
   },
   {
     "tag": "🇱🇻 LV LV-https3",
     "type": "http",
-    "server": "89.111.30.89",
+    "server": "89.111.28.78",
     "server_port": 443,
     "tls": {
       "enabled": true,
-      "server_name": "89.111.30.89",
+      "server_name": "89.111.28.78",
       "insecure": true
     }
   },
   {
-    "tag": "🇱🇻 LV 🇺🇸US-https2|T#4",
+    "tag": "🇱🇻 LV 🇺🇸US-https5|T#2",
     "type": "http",
-    "server": "185.219.159.15",
+    "server": "185.219.159.133",
     "server_port": 443,
     "tls": {
       "enabled": true,
-      "server_name": "185.219.159.15",
-      "insecure": true
-    }
-  },
-  {
-    "tag": "🇱🇻 LV 🇺🇸US-https2|T",
-    "type": "http",
-    "server": "185.219.157.127",
-    "server_port": 443,
-    "tls": {
-      "enabled": true,
-      "server_name": "185.219.157.127",
+      "server_name": "185.219.159.133",
       "insecure": true
     }
   },
@@ -231,117 +352,29 @@
     }
   },
   {
-    "tag": "🇱🇻 LV 🇺🇸US-https6|T#1",
+    "tag": "🇱🇻 LV 🇺🇸US-https2|T",
     "type": "http",
-    "server": "185.219.159.109",
+    "server": "185.219.157.127",
     "server_port": 443,
     "tls": {
       "enabled": true,
-      "server_name": "185.219.159.109",
-      "insecure": true
-    }
-  },
-  {
-    "tag": "🇱🇻 LV 🇺🇸US-https3|T#5",
-    "type": "http",
-    "server": "185.219.159.110",
-    "server_port": 443,
-    "tls": {
-      "enabled": true,
-      "server_name": "185.219.159.110",
+      "server_name": "185.219.157.127",
       "insecure": true
     }
   },
   {
     "tag": "🇱🇻 LV LV-https4",
     "type": "http",
-    "server": "89.111.28.78",
+    "server": "89.111.30.89",
     "server_port": 443,
     "tls": {
       "enabled": true,
-      "server_name": "89.111.28.78",
-      "insecure": true
-    }
-  },
-  {
-    "tag": "🇩🇪 DE 🇩🇪DE-https23",
-    "type": "http",
-    "server": "217.92.132.233",
-    "server_port": 443,
-    "tls": {
-      "enabled": true,
-      "server_name": "217.92.132.233",
+      "server_name": "89.111.30.89",
       "insecure": true
     }
   },
   {
     "tag": "🇱🇻 LV LV-https5",
-    "type": "http",
-    "server": "89.111.28.74",
-    "server_port": 443,
-    "tls": {
-      "enabled": true,
-      "server_name": "89.111.28.74",
-      "insecure": true
-    }
-  },
-  {
-    "tag": "🇱🇻 LV 🇺🇸US-https4|T#4",
-    "type": "http",
-    "server": "185.219.159.107",
-    "server_port": 443,
-    "tls": {
-      "enabled": true,
-      "server_name": "185.219.159.107",
-      "insecure": true
-    }
-  },
-  {
-    "tag": "🇱🇻 LV 🇺🇸US-https5|T#1",
-    "type": "http",
-    "server": "185.219.159.133",
-    "server_port": 443,
-    "tls": {
-      "enabled": true,
-      "server_name": "185.219.159.133",
-      "insecure": true
-    }
-  },
-  {
-    "tag": "🇱🇻 LV LV-https6",
-    "type": "http",
-    "server": "89.111.30.182",
-    "server_port": 443,
-    "tls": {
-      "enabled": true,
-      "server_name": "89.111.30.182",
-      "insecure": true
-    }
-  },
-  {
-    "tag": "🇱🇻 LV LV-https7",
-    "type": "http",
-    "server": "89.111.28.75",
-    "server_port": 443,
-    "tls": {
-      "enabled": true,
-      "server_name": "89.111.28.75",
-      "insecure": true
-    }
-  },
-  {
-    "tag": "🇱🇻 LV 🇺🇸US-https7|T#1",
-    "type": "http",
-    "server": "185.219.159.102",
-    "server_port": 443,
-    "tls": {
-      "enabled": true,
-      "server_name": "185.219.159.102",
-      "insecure": true
-    }
-  },
-  {
-    "tag": "🇱🇻 LV LV-https8",
     "type": "http",
     "server": "89.111.28.79",
     "server_port": 443,
@@ -352,18 +385,95 @@
     }
   },
   {
-    "tag": "🇫🇷 FR 🇫🇷FR-https17",
+    "tag": "🇱🇻 LV 🇺🇸US-https4|T#5",
     "type": "http",
-    "server": "45.13.104.49",
+    "server": "185.219.159.107",
     "server_port": 443,
     "tls": {
       "enabled": true,
-      "server_name": "45.13.104.49",
+      "server_name": "185.219.159.107",
       "insecure": true
     }
   },
   {
-    "tag": "🇷🇴 RO 🇷🇴RO-https6",
+    "tag": "🇱🇻 LV 🇺🇸US-https1|T#23",
+    "type": "http",
+    "server": "185.219.159.16",
+    "server_port": 443,
+    "tls": {
+      "enabled": true,
+      "server_name": "185.219.159.16",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇱🇻 LV 🇺🇸US-https6|T#2",
+    "type": "http",
+    "server": "185.219.159.109",
+    "server_port": 443,
+    "tls": {
+      "enabled": true,
+      "server_name": "185.219.159.109",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇱🇻 LV 🇺🇸US-https3|T#7",
+    "type": "http",
+    "server": "185.219.159.110",
+    "server_port": 443,
+    "tls": {
+      "enabled": true,
+      "server_name": "185.219.159.110",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇱🇻 LV LV-https6",
+    "type": "http",
+    "server": "89.111.31.249",
+    "server_port": 443,
+    "tls": {
+      "enabled": true,
+      "server_name": "89.111.31.249",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇱🇻 LV LV-https7",
+    "type": "http",
+    "server": "89.111.28.74",
+    "server_port": 443,
+    "tls": {
+      "enabled": true,
+      "server_name": "89.111.28.74",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇫🇷 FR 🇫🇷FR-https24",
+    "type": "http",
+    "server": "83.206.1.225",
+    "server_port": 8090,
+    "tls": {
+      "enabled": true,
+      "server_name": "83.206.1.225",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇱🇻 LV 🇺🇸US-https2|T#5",
+    "type": "http",
+    "server": "185.219.159.15",
+    "server_port": 443,
+    "tls": {
+      "enabled": true,
+      "server_name": "185.219.159.15",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇷🇴 RO 🇷🇴RO-https13",
     "type": "http",
     "server": "81.180.222.73",
     "server_port": 443,
@@ -374,7 +484,7 @@
     }
   },
   {
-    "tag": "🇵🇱 PL 🇺🇸US-https1|T#15",
+    "tag": "🇵🇱 PL 🇺🇸US-https1|T#14",
     "type": "http",
     "server": "213.241.124.228",
     "server_port": 443,
@@ -385,7 +495,7 @@
     }
   },
   {
-    "tag": "🇮🇹 IT 🇮🇹IT-https7",
+    "tag": "🇮🇹 IT 🇮🇹IT-https8",
     "type": "http",
     "server": "93.63.43.131",
     "server_port": 443,
@@ -396,7 +506,18 @@
     }
   },
   {
-    "tag": "🇷🇸 RS 🇺🇸US-https1|T#38",
+    "tag": "🇷🇺 RU 🇷🇺RU-https1",
+    "type": "http",
+    "server": "91.246.116.84",
+    "server_port": 443,
+    "tls": {
+      "enabled": true,
+      "server_name": "91.246.116.84",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇷🇸 RS 🇺🇸US-https1|T#37",
     "type": "http",
     "server": "212.200.119.174",
     "server_port": 443,
@@ -418,13 +539,24 @@
     }
   },
   {
-    "tag": "🇮🇹 IT 🇮🇹IT-https12",
+    "tag": "🇺🇸 US 🇺🇸US-https108",
     "type": "http",
-    "server": "109.116.41.154",
+    "server": "173.13.157.60",
     "server_port": 443,
     "tls": {
       "enabled": true,
-      "server_name": "109.116.41.154",
+      "server_name": "173.13.157.60",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇭🇰 HK 🇭🇰HK-https2",
+    "type": "http",
+    "server": "221.126.247.53",
+    "server_port": 22,
+    "tls": {
+      "enabled": true,
+      "server_name": "221.126.247.53",
       "insecure": true
     }
   },
@@ -440,28 +572,6 @@
     }
   },
   {
-    "tag": "🇰🇷 KR 🇰🇷KR-https1",
-    "type": "http",
-    "server": "58.120.141.74",
-    "server_port": 443,
-    "tls": {
-      "enabled": true,
-      "server_name": "58.120.141.74",
-      "insecure": true
-    }
-  },
-  {
-    "tag": "🇵🇱 PL 🇵🇱PL-https3",
-    "type": "http",
-    "server": "83.13.36.250",
-    "server_port": 443,
-    "tls": {
-      "enabled": true,
-      "server_name": "83.13.36.250",
-      "insecure": true
-    }
-  },
-  {
     "tag": "🇹🇬 TG TG-https1",
     "type": "http",
     "server": "156.38.64.51",
@@ -473,46 +583,46 @@
     }
   },
   {
-    "tag": "🇱🇻 LV LV-https9",
+    "tag": "🇱🇻 LV LV-https8",
     "type": "http",
-    "server": "89.111.31.247",
+    "server": "89.111.30.182",
     "server_port": 443,
     "tls": {
       "enabled": true,
-      "server_name": "89.111.31.247",
+      "server_name": "89.111.30.182",
       "insecure": true
     }
   },
   {
-    "tag": "🇭🇰 HK 🇭🇰HK-https6",
+    "tag": "🇮🇩 ID 🇮🇩ID-https3",
+    "type": "http",
+    "server": "178.248.73.58",
+    "server_port": 443,
+    "tls": {
+      "enabled": true,
+      "server_name": "178.248.73.58",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇱🇻 LV LV-https9",
+    "type": "http",
+    "server": "89.111.27.220",
+    "server_port": 443,
+    "tls": {
+      "enabled": true,
+      "server_name": "89.111.27.220",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇭🇰 HK 🇭🇰HK-https7",
     "type": "http",
     "server": "221.120.177.43",
     "server_port": 443,
     "tls": {
       "enabled": true,
       "server_name": "221.120.177.43",
-      "insecure": true
-    }
-  },
-  {
-    "tag": "🇴🇲 OM 🇺🇸US-https1|T#176",
-    "type": "http",
-    "server": "134.0.214.206",
-    "server_port": 443,
-    "tls": {
-      "enabled": true,
-      "server_name": "134.0.214.206",
-      "insecure": true
-    }
-  },
-  {
-    "tag": "🇺🇸 US 🇺🇸US-https86",
-    "type": "http",
-    "server": "173.13.157.60",
-    "server_port": 443,
-    "tls": {
-      "enabled": true,
-      "server_name": "173.13.157.60",
       "insecure": true
     }
   },
@@ -528,13 +638,24 @@
     }
   },
   {
-    "tag": "🇱🇻 LV LV-https10",
+    "tag": "🇳🇦 NA NA-https1",
     "type": "http",
-    "server": "89.111.27.219",
+    "server": "41.205.129.179",
     "server_port": 443,
     "tls": {
       "enabled": true,
-      "server_name": "89.111.27.219",
+      "server_name": "41.205.129.179",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇱🇻 LV LV-https10",
+    "type": "http",
+    "server": "89.111.31.247",
+    "server_port": 443,
+    "tls": {
+      "enabled": true,
+      "server_name": "89.111.31.247",
       "insecure": true
     }
   },
@@ -557,28 +678,6 @@
     "tls": {
       "enabled": true,
       "server_name": "196.21.61.67",
-      "insecure": true
-    }
-  },
-  {
-    "tag": "🇱🇻 LV LV-https11",
-    "type": "http",
-    "server": "89.111.27.218",
-    "server_port": 443,
-    "tls": {
-      "enabled": true,
-      "server_name": "89.111.27.218",
-      "insecure": true
-    }
-  },
-  {
-    "tag": "🇮🇩 ID 🇮🇩ID-https5",
-    "type": "http",
-    "server": "178.248.73.58",
-    "server_port": 443,
-    "tls": {
-      "enabled": true,
-      "server_name": "178.248.73.58",
       "insecure": true
     }
   }

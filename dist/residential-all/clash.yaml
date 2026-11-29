@@ -4,7 +4,7 @@ log-level: warning
 external-controller: 127.0.0.1:9090
 ipv6: false
 proxies:
-- name: 🇺🇸 US 🇺🇸US-https10
+- name: 🇺🇸 US 🇺🇸US-https15
   type: http
   server: 74.103.66.18
   port: 443
@@ -14,7 +14,27 @@ proxies:
   servername: 74.103.66.18
   iptype: jk
   country_code: US
-- name: 🇺🇸 US 🇺🇸US-https57
+- name: 🇺🇸 US 🇺🇸US-https24
+  type: http
+  server: 173.42.49.102
+  port: 8090
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 173.42.49.102
+  iptype: jk
+  country_code: US
+- name: 🇫🇷 FR 🇫🇷FR-https6
+  type: http
+  server: 130.180.211.56
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 130.180.211.56
+  iptype: jk
+  country_code: FR
+- name: 🇺🇸 US 🇺🇸US-https83
   type: http
   server: 73.97.247.195
   port: 443
@@ -24,20 +44,16 @@ proxies:
   servername: 73.97.247.195
   iptype: jk
   country_code: US
-- name: 🇸🇪 SE 瑞士 001
-  type: vless
-  network: grpc
-  server: 138.124.86.230
-  port: 48115
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  servername: 138-124-86-230.sslip.io
-  tls: true
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
+- name: 🇺🇸 US 🇺🇸US-https1|T#179
+  type: http
+  server: 50.76.211.251
+  port: 8090
   udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 50.76.211.251
   iptype: jk
-  country_code: SE
+  country_code: US
 - name: 🇨🇷 CR CR-https1
   type: http
   server: 190.113.112.147
@@ -48,17 +64,7 @@ proxies:
   servername: 190.113.112.147
   iptype: jk
   country_code: CR
-- name: 🇩🇪 DE 🇺🇸US-https1|T#27
-  type: http
-  server: 198.40.90.50
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 198.40.90.50
-  iptype: jk
-  country_code: DE
-- name: 🇪🇸 ES 🇪🇸ES-https2
+- name: 🇪🇸 ES 🇪🇸ES-https1
   type: http
   server: 188.77.69.184
   port: 443
@@ -68,17 +74,17 @@ proxies:
   servername: 188.77.69.184
   iptype: jk
   country_code: ES
-- name: 🇩🇪 DE 🇩🇪DE-https15
+- name: 🇩🇪 DE 🇺🇸US-https1|T#26
   type: http
-  server: 193.203.16.6
+  server: 198.40.90.50
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 193.203.16.6
+  servername: 198.40.90.50
   iptype: jk
   country_code: DE
-- name: 🇫🇷 FR 🇫🇷FR-https7
+- name: 🇫🇷 FR 🇫🇷FR-https9
   type: http
   server: 82.66.235.221
   port: 443
@@ -88,7 +94,37 @@ proxies:
   servername: 82.66.235.221
   iptype: jk
   country_code: FR
-- name: 🇩🇪 DE 🇩🇪DE-https16
+- name: 🇩🇪 DE 🇩🇪DE-https23
+  type: http
+  server: 193.203.16.6
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 193.203.16.6
+  iptype: jk
+  country_code: DE
+- name: 🇫🇷 FR 🇫🇷FR-https10
+  type: http
+  server: 80.124.109.22
+  port: 8090
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 80.124.109.22
+  iptype: jk
+  country_code: FR
+- name: 🇺🇸 US 🇺🇸US-https85
+  type: http
+  server: 24.142.229.178
+  port: 8090
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 24.142.229.178
+  iptype: jk
+  country_code: US
+- name: 🇩🇪 DE 🇩🇪DE-https24
   type: http
   server: 217.237.171.227
   port: 443
@@ -98,26 +134,16 @@ proxies:
   servername: 217.237.171.227
   iptype: jk
   country_code: DE
-- name: 🇩🇪 DE 🇺🇸US-https1|T#70
+- name: 🇨🇷 CR CR-https3
   type: http
-  server: 176.94.74.21
-  port: 443
+  server: 190.113.112.147
+  port: 4443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 176.94.74.21
+  servername: 190.113.112.147
   iptype: jk
-  country_code: DE
-- name: 🇮🇹 IT 🇮🇹IT-https2
-  type: http
-  server: 195.231.110.164
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 195.231.110.164
-  iptype: jk
-  country_code: IT
+  country_code: CR
 - name: 🇸🇮 SI SI-https1
   type: http
   server: 193.77.81.97
@@ -128,7 +154,17 @@ proxies:
   servername: 193.77.81.97
   iptype: jk
   country_code: SI
-- name: 🇩🇰 DK 🇺🇸US-https1|T#17
+- name: 🇫🇷 FR 🇫🇷FR-https15
+  type: http
+  server: 83.172.143.53
+  port: 4443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 83.172.143.53
+  iptype: jk
+  country_code: FR
+- name: 🇩🇰 DK 🇺🇸US-https1|T#16
   type: http
   server: 87.238.253.66
   port: 443
@@ -138,7 +174,17 @@ proxies:
   servername: 87.238.253.66
   iptype: jk
   country_code: DK
-- name: 🇸🇰 SK SK-https2
+- name: 🇩🇪 DE 🇺🇸US-https1|T#68
+  type: http
+  server: 176.94.74.21
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 176.94.74.21
+  iptype: jk
+  country_code: DE
+- name: 🇸🇰 SK SK-https1
   type: http
   server: 195.146.134.204
   port: 443
@@ -148,7 +194,7 @@ proxies:
   servername: 195.146.134.204
   iptype: jk
   country_code: SK
-- name: 🇨🇷 CR CR-https3
+- name: 🇨🇷 CR CR-https4
   type: http
   server: 138.118.81.189
   port: 443
@@ -158,6 +204,66 @@ proxies:
   servername: 138.118.81.189
   iptype: jk
   country_code: CR
+- name: 🇭🇺 HU 🇭🇺HU-https4
+  type: http
+  server: 193.226.205.54
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 193.226.205.54
+  iptype: jk
+  country_code: HU
+- name: 🇮🇹 IT 🇮🇹IT-https2
+  type: http
+  server: 195.231.110.164
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 195.231.110.164
+  iptype: jk
+  country_code: IT
+- name: 🇫🇷 FR 🇫🇷FR-https22
+  type: http
+  server: 80.15.99.54
+  port: 8090
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 80.15.99.54
+  iptype: jk
+  country_code: FR
+- name: 🇺🇸 US 🇺🇸US-https86
+  type: http
+  server: 184.188.139.2
+  port: 8090
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 184.188.139.2
+  iptype: jk
+  country_code: US
+- name: 🇩🇪 DE 🇩🇪DE-https35
+  type: http
+  server: 217.92.132.233
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 217.92.132.233
+  iptype: jk
+  country_code: DE
+- name: 🇫🇷 FR 🇫🇷FR-https23
+  type: http
+  server: 45.13.104.49
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 45.13.104.49
+  iptype: jk
+  country_code: FR
 - name: 🇮🇹 IT 🇮🇹IT-https3
   type: http
   server: 83.103.36.213
@@ -168,54 +274,44 @@ proxies:
   servername: 83.103.36.213
   iptype: jk
   country_code: IT
+- name: 🇺🇸 US 🇺🇸US-https96
+  type: http
+  server: 98.101.229.212
+  port: 8090
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 98.101.229.212
+  iptype: jk
+  country_code: US
 - name: 🇱🇻 LV LV-https2
   type: http
-  server: 89.111.31.249
+  server: 89.111.28.75
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 89.111.31.249
-  iptype: jk
-  country_code: LV
-- name: 🇱🇻 LV 🇺🇸US-https1|T#24
-  type: http
-  server: 185.219.159.16
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 185.219.159.16
+  servername: 89.111.28.75
   iptype: jk
   country_code: LV
 - name: 🇱🇻 LV LV-https3
   type: http
-  server: 89.111.30.89
+  server: 89.111.28.78
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 89.111.30.89
+  servername: 89.111.28.78
   iptype: jk
   country_code: LV
-- name: 🇱🇻 LV 🇺🇸US-https2|T#4
+- name: 🇱🇻 LV 🇺🇸US-https5|T#2
   type: http
-  server: 185.219.159.15
+  server: 185.219.159.133
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 185.219.159.15
-  iptype: jk
-  country_code: LV
-- name: 🇱🇻 LV 🇺🇸US-https2|T
-  type: http
-  server: 185.219.157.127
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 185.219.157.127
+  servername: 185.219.159.133
   iptype: jk
   country_code: LV
 - name: 🇱🇻 LV 🇺🇸US-https1|T#1
@@ -228,107 +324,27 @@ proxies:
   servername: 185.219.157.125
   iptype: jk
   country_code: LV
-- name: 🇱🇻 LV 🇺🇸US-https6|T#1
+- name: 🇱🇻 LV 🇺🇸US-https2|T
   type: http
-  server: 185.219.159.109
+  server: 185.219.157.127
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 185.219.159.109
-  iptype: jk
-  country_code: LV
-- name: 🇱🇻 LV 🇺🇸US-https3|T#5
-  type: http
-  server: 185.219.159.110
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 185.219.159.110
+  servername: 185.219.157.127
   iptype: jk
   country_code: LV
 - name: 🇱🇻 LV LV-https4
   type: http
-  server: 89.111.28.78
+  server: 89.111.30.89
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 89.111.28.78
+  servername: 89.111.30.89
   iptype: jk
   country_code: LV
-- name: 🇩🇪 DE 🇩🇪DE-https23
-  type: http
-  server: 217.92.132.233
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 217.92.132.233
-  iptype: jk
-  country_code: DE
 - name: 🇱🇻 LV LV-https5
-  type: http
-  server: 89.111.28.74
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 89.111.28.74
-  iptype: jk
-  country_code: LV
-- name: 🇱🇻 LV 🇺🇸US-https4|T#4
-  type: http
-  server: 185.219.159.107
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 185.219.159.107
-  iptype: jk
-  country_code: LV
-- name: 🇱🇻 LV 🇺🇸US-https5|T#1
-  type: http
-  server: 185.219.159.133
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 185.219.159.133
-  iptype: jk
-  country_code: LV
-- name: 🇱🇻 LV LV-https6
-  type: http
-  server: 89.111.30.182
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 89.111.30.182
-  iptype: jk
-  country_code: LV
-- name: 🇱🇻 LV LV-https7
-  type: http
-  server: 89.111.28.75
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 89.111.28.75
-  iptype: jk
-  country_code: LV
-- name: 🇱🇻 LV 🇺🇸US-https7|T#1
-  type: http
-  server: 185.219.159.102
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 185.219.159.102
-  iptype: jk
-  country_code: LV
-- name: 🇱🇻 LV LV-https8
   type: http
   server: 89.111.28.79
   port: 443
@@ -338,17 +354,87 @@ proxies:
   servername: 89.111.28.79
   iptype: jk
   country_code: LV
-- name: 🇫🇷 FR 🇫🇷FR-https17
+- name: 🇱🇻 LV 🇺🇸US-https4|T#5
   type: http
-  server: 45.13.104.49
+  server: 185.219.159.107
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 45.13.104.49
+  servername: 185.219.159.107
+  iptype: jk
+  country_code: LV
+- name: 🇱🇻 LV 🇺🇸US-https1|T#23
+  type: http
+  server: 185.219.159.16
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 185.219.159.16
+  iptype: jk
+  country_code: LV
+- name: 🇱🇻 LV 🇺🇸US-https6|T#2
+  type: http
+  server: 185.219.159.109
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 185.219.159.109
+  iptype: jk
+  country_code: LV
+- name: 🇱🇻 LV 🇺🇸US-https3|T#7
+  type: http
+  server: 185.219.159.110
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 185.219.159.110
+  iptype: jk
+  country_code: LV
+- name: 🇱🇻 LV LV-https6
+  type: http
+  server: 89.111.31.249
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 89.111.31.249
+  iptype: jk
+  country_code: LV
+- name: 🇱🇻 LV LV-https7
+  type: http
+  server: 89.111.28.74
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 89.111.28.74
+  iptype: jk
+  country_code: LV
+- name: 🇫🇷 FR 🇫🇷FR-https24
+  type: http
+  server: 83.206.1.225
+  port: 8090
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 83.206.1.225
   iptype: jk
   country_code: FR
-- name: 🇷🇴 RO 🇷🇴RO-https6
+- name: 🇱🇻 LV 🇺🇸US-https2|T#5
+  type: http
+  server: 185.219.159.15
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 185.219.159.15
+  iptype: jk
+  country_code: LV
+- name: 🇷🇴 RO 🇷🇴RO-https13
   type: http
   server: 81.180.222.73
   port: 443
@@ -358,7 +444,7 @@ proxies:
   servername: 81.180.222.73
   iptype: jk
   country_code: RO
-- name: 🇵🇱 PL 🇺🇸US-https1|T#15
+- name: 🇵🇱 PL 🇺🇸US-https1|T#14
   type: http
   server: 213.241.124.228
   port: 443
@@ -368,7 +454,7 @@ proxies:
   servername: 213.241.124.228
   iptype: jk
   country_code: PL
-- name: 🇮🇹 IT 🇮🇹IT-https7
+- name: 🇮🇹 IT 🇮🇹IT-https8
   type: http
   server: 93.63.43.131
   port: 443
@@ -378,7 +464,17 @@ proxies:
   servername: 93.63.43.131
   iptype: jk
   country_code: IT
-- name: 🇷🇸 RS 🇺🇸US-https1|T#38
+- name: 🇷🇺 RU 🇷🇺RU-https1
+  type: http
+  server: 91.246.116.84
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 91.246.116.84
+  iptype: jk
+  country_code: RU
+- name: 🇷🇸 RS 🇺🇸US-https1|T#37
   type: http
   server: 212.200.119.174
   port: 443
@@ -398,16 +494,26 @@ proxies:
   servername: 2.228.224.4
   iptype: jk
   country_code: IT
-- name: 🇮🇹 IT 🇮🇹IT-https12
+- name: 🇺🇸 US 🇺🇸US-https108
   type: http
-  server: 109.116.41.154
+  server: 173.13.157.60
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 109.116.41.154
+  servername: 173.13.157.60
   iptype: jk
-  country_code: IT
+  country_code: US
+- name: 🇭🇰 HK 🇭🇰HK-https2
+  type: http
+  server: 221.126.247.53
+  port: 22
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 221.126.247.53
+  iptype: jk
+  country_code: HK
 - name: 🇵🇾 PY PY-https1
   type: http
   server: 181.126.49.38
@@ -418,26 +524,6 @@ proxies:
   servername: 181.126.49.38
   iptype: jk
   country_code: PY
-- name: 🇰🇷 KR 🇰🇷KR-https1
-  type: http
-  server: 58.120.141.74
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 58.120.141.74
-  iptype: jk
-  country_code: KR
-- name: 🇵🇱 PL 🇵🇱PL-https3
-  type: http
-  server: 83.13.36.250
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 83.13.36.250
-  iptype: jk
-  country_code: PL
 - name: 🇹🇬 TG TG-https1
   type: http
   server: 156.38.64.51
@@ -448,17 +534,37 @@ proxies:
   servername: 156.38.64.51
   iptype: jk
   country_code: TG
-- name: 🇱🇻 LV LV-https9
+- name: 🇱🇻 LV LV-https8
   type: http
-  server: 89.111.31.247
+  server: 89.111.30.182
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 89.111.31.247
+  servername: 89.111.30.182
   iptype: jk
   country_code: LV
-- name: 🇭🇰 HK 🇭🇰HK-https6
+- name: 🇮🇩 ID 🇮🇩ID-https3
+  type: http
+  server: 178.248.73.58
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 178.248.73.58
+  iptype: jk
+  country_code: ID
+- name: 🇱🇻 LV LV-https9
+  type: http
+  server: 89.111.27.220
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 89.111.27.220
+  iptype: jk
+  country_code: LV
+- name: 🇭🇰 HK 🇭🇰HK-https7
   type: http
   server: 221.120.177.43
   port: 443
@@ -468,26 +574,6 @@ proxies:
   servername: 221.120.177.43
   iptype: jk
   country_code: HK
-- name: 🇴🇲 OM 🇺🇸US-https1|T#176
-  type: http
-  server: 134.0.214.206
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 134.0.214.206
-  iptype: jk
-  country_code: OM
-- name: 🇺🇸 US 🇺🇸US-https86
-  type: http
-  server: 173.13.157.60
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 173.13.157.60
-  iptype: jk
-  country_code: US
 - name: 🇿🇦 ZA 🇿🇦ZA-https2
   type: http
   server: 196.21.109.82
@@ -498,14 +584,24 @@ proxies:
   servername: 196.21.109.82
   iptype: jk
   country_code: ZA
-- name: 🇱🇻 LV LV-https10
+- name: 🇳🇦 NA NA-https1
   type: http
-  server: 89.111.27.219
+  server: 41.205.129.179
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 89.111.27.219
+  servername: 41.205.129.179
+  iptype: jk
+  country_code: NA
+- name: 🇱🇻 LV LV-https10
+  type: http
+  server: 89.111.31.247
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 89.111.31.247
   iptype: jk
   country_code: LV
 - name: 🇵🇰 PK 🇵🇰PK-https1
@@ -528,26 +624,6 @@ proxies:
   servername: 196.21.61.67
   iptype: jk
   country_code: ZA
-- name: 🇱🇻 LV LV-https11
-  type: http
-  server: 89.111.27.218
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 89.111.27.218
-  iptype: jk
-  country_code: LV
-- name: 🇮🇩 ID 🇮🇩ID-https5
-  type: http
-  server: 178.248.73.58
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 178.248.73.58
-  iptype: jk
-  country_code: ID
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -555,136 +631,152 @@ proxy-groups:
   - ⚡ 精选速度
   - ♻️ 自动测速
   - DIRECT
-  - 🇺🇸 US 🇺🇸US-https10
-  - 🇺🇸 US 🇺🇸US-https57
-  - 🇸🇪 SE 瑞士 001
+  - 🇺🇸 US 🇺🇸US-https15
+  - 🇺🇸 US 🇺🇸US-https24
+  - 🇫🇷 FR 🇫🇷FR-https6
+  - 🇺🇸 US 🇺🇸US-https83
+  - 🇺🇸 US 🇺🇸US-https1|T#179
   - 🇨🇷 CR CR-https1
-  - 🇩🇪 DE 🇺🇸US-https1|T#27
-  - 🇪🇸 ES 🇪🇸ES-https2
-  - 🇩🇪 DE 🇩🇪DE-https15
-  - 🇫🇷 FR 🇫🇷FR-https7
-  - 🇩🇪 DE 🇩🇪DE-https16
-  - 🇩🇪 DE 🇺🇸US-https1|T#70
-  - 🇮🇹 IT 🇮🇹IT-https2
-  - 🇸🇮 SI SI-https1
-  - 🇩🇰 DK 🇺🇸US-https1|T#17
-  - 🇸🇰 SK SK-https2
-  - 🇨🇷 CR CR-https3
-  - 🇮🇹 IT 🇮🇹IT-https3
-  - 🇱🇻 LV LV-https2
-  - 🇱🇻 LV 🇺🇸US-https1|T#24
-  - 🇱🇻 LV LV-https3
-  - 🇱🇻 LV 🇺🇸US-https2|T#4
-  - 🇱🇻 LV 🇺🇸US-https2|T
-  - 🇱🇻 LV 🇺🇸US-https1|T#1
-  - 🇱🇻 LV 🇺🇸US-https6|T#1
-  - 🇱🇻 LV 🇺🇸US-https3|T#5
-  - 🇱🇻 LV LV-https4
+  - 🇪🇸 ES 🇪🇸ES-https1
+  - 🇩🇪 DE 🇺🇸US-https1|T#26
+  - 🇫🇷 FR 🇫🇷FR-https9
   - 🇩🇪 DE 🇩🇪DE-https23
+  - 🇫🇷 FR 🇫🇷FR-https10
+  - 🇺🇸 US 🇺🇸US-https85
+  - 🇩🇪 DE 🇩🇪DE-https24
+  - 🇨🇷 CR CR-https3
+  - 🇸🇮 SI SI-https1
+  - 🇫🇷 FR 🇫🇷FR-https15
+  - 🇩🇰 DK 🇺🇸US-https1|T#16
+  - 🇩🇪 DE 🇺🇸US-https1|T#68
+  - 🇸🇰 SK SK-https1
+  - 🇨🇷 CR CR-https4
+  - 🇭🇺 HU 🇭🇺HU-https4
+  - 🇮🇹 IT 🇮🇹IT-https2
+  - 🇫🇷 FR 🇫🇷FR-https22
+  - 🇺🇸 US 🇺🇸US-https86
+  - 🇩🇪 DE 🇩🇪DE-https35
+  - 🇫🇷 FR 🇫🇷FR-https23
+  - 🇮🇹 IT 🇮🇹IT-https3
+  - 🇺🇸 US 🇺🇸US-https96
+  - 🇱🇻 LV LV-https2
+  - 🇱🇻 LV LV-https3
+  - 🇱🇻 LV 🇺🇸US-https5|T#2
+  - 🇱🇻 LV 🇺🇸US-https1|T#1
+  - 🇱🇻 LV 🇺🇸US-https2|T
+  - 🇱🇻 LV LV-https4
   - 🇱🇻 LV LV-https5
-  - 🇱🇻 LV 🇺🇸US-https4|T#4
-  - 🇱🇻 LV 🇺🇸US-https5|T#1
+  - 🇱🇻 LV 🇺🇸US-https4|T#5
+  - 🇱🇻 LV 🇺🇸US-https1|T#23
+  - 🇱🇻 LV 🇺🇸US-https6|T#2
+  - 🇱🇻 LV 🇺🇸US-https3|T#7
   - 🇱🇻 LV LV-https6
   - 🇱🇻 LV LV-https7
-  - 🇱🇻 LV 🇺🇸US-https7|T#1
-  - 🇱🇻 LV LV-https8
-  - 🇫🇷 FR 🇫🇷FR-https17
-  - 🇷🇴 RO 🇷🇴RO-https6
-  - 🇵🇱 PL 🇺🇸US-https1|T#15
-  - 🇮🇹 IT 🇮🇹IT-https7
-  - 🇷🇸 RS 🇺🇸US-https1|T#38
+  - 🇫🇷 FR 🇫🇷FR-https24
+  - 🇱🇻 LV 🇺🇸US-https2|T#5
+  - 🇷🇴 RO 🇷🇴RO-https13
+  - 🇵🇱 PL 🇺🇸US-https1|T#14
+  - 🇮🇹 IT 🇮🇹IT-https8
+  - 🇷🇺 RU 🇷🇺RU-https1
+  - 🇷🇸 RS 🇺🇸US-https1|T#37
   - 🇮🇹 IT 🇮🇹IT-https11
-  - 🇮🇹 IT 🇮🇹IT-https12
+  - 🇺🇸 US 🇺🇸US-https108
+  - 🇭🇰 HK 🇭🇰HK-https2
   - 🇵🇾 PY PY-https1
-  - 🇰🇷 KR 🇰🇷KR-https1
-  - 🇵🇱 PL 🇵🇱PL-https3
   - 🇹🇬 TG TG-https1
+  - 🇱🇻 LV LV-https8
+  - 🇮🇩 ID 🇮🇩ID-https3
   - 🇱🇻 LV LV-https9
-  - 🇭🇰 HK 🇭🇰HK-https6
-  - 🇴🇲 OM 🇺🇸US-https1|T#176
-  - 🇺🇸 US 🇺🇸US-https86
+  - 🇭🇰 HK 🇭🇰HK-https7
   - 🇿🇦 ZA 🇿🇦ZA-https2
+  - 🇳🇦 NA NA-https1
   - 🇱🇻 LV LV-https10
   - 🇵🇰 PK 🇵🇰PK-https1
   - 🇿🇦 ZA 🇿🇦ZA-https3
-  - 🇱🇻 LV LV-https11
-  - 🇮🇩 ID 🇮🇩ID-https5
 - name: ⚡ 精选速度
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸 US 🇺🇸US-https10
-  - 🇺🇸 US 🇺🇸US-https57
-  - 🇸🇪 SE 瑞士 001
+  - 🇺🇸 US 🇺🇸US-https15
+  - 🇺🇸 US 🇺🇸US-https24
+  - 🇫🇷 FR 🇫🇷FR-https6
+  - 🇺🇸 US 🇺🇸US-https83
+  - 🇺🇸 US 🇺🇸US-https1|T#179
   - 🇨🇷 CR CR-https1
-  - 🇩🇪 DE 🇺🇸US-https1|T#27
-  - 🇪🇸 ES 🇪🇸ES-https2
-  - 🇩🇪 DE 🇩🇪DE-https15
-  - 🇫🇷 FR 🇫🇷FR-https7
-  - 🇩🇪 DE 🇩🇪DE-https16
-  - 🇩🇪 DE 🇺🇸US-https1|T#70
+  - 🇪🇸 ES 🇪🇸ES-https1
+  - 🇩🇪 DE 🇺🇸US-https1|T#26
+  - 🇫🇷 FR 🇫🇷FR-https9
+  - 🇩🇪 DE 🇩🇪DE-https23
 - name: ♻️ 自动测速
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸 US 🇺🇸US-https10
-  - 🇺🇸 US 🇺🇸US-https57
-  - 🇸🇪 SE 瑞士 001
+  - 🇺🇸 US 🇺🇸US-https15
+  - 🇺🇸 US 🇺🇸US-https24
+  - 🇫🇷 FR 🇫🇷FR-https6
+  - 🇺🇸 US 🇺🇸US-https83
+  - 🇺🇸 US 🇺🇸US-https1|T#179
   - 🇨🇷 CR CR-https1
-  - 🇩🇪 DE 🇺🇸US-https1|T#27
-  - 🇪🇸 ES 🇪🇸ES-https2
-  - 🇩🇪 DE 🇩🇪DE-https15
-  - 🇫🇷 FR 🇫🇷FR-https7
-  - 🇩🇪 DE 🇩🇪DE-https16
-  - 🇩🇪 DE 🇺🇸US-https1|T#70
-  - 🇮🇹 IT 🇮🇹IT-https2
-  - 🇸🇮 SI SI-https1
-  - 🇩🇰 DK 🇺🇸US-https1|T#17
-  - 🇸🇰 SK SK-https2
-  - 🇨🇷 CR CR-https3
-  - 🇮🇹 IT 🇮🇹IT-https3
-  - 🇱🇻 LV LV-https2
-  - 🇱🇻 LV 🇺🇸US-https1|T#24
-  - 🇱🇻 LV LV-https3
-  - 🇱🇻 LV 🇺🇸US-https2|T#4
-  - 🇱🇻 LV 🇺🇸US-https2|T
-  - 🇱🇻 LV 🇺🇸US-https1|T#1
-  - 🇱🇻 LV 🇺🇸US-https6|T#1
-  - 🇱🇻 LV 🇺🇸US-https3|T#5
-  - 🇱🇻 LV LV-https4
+  - 🇪🇸 ES 🇪🇸ES-https1
+  - 🇩🇪 DE 🇺🇸US-https1|T#26
+  - 🇫🇷 FR 🇫🇷FR-https9
   - 🇩🇪 DE 🇩🇪DE-https23
+  - 🇫🇷 FR 🇫🇷FR-https10
+  - 🇺🇸 US 🇺🇸US-https85
+  - 🇩🇪 DE 🇩🇪DE-https24
+  - 🇨🇷 CR CR-https3
+  - 🇸🇮 SI SI-https1
+  - 🇫🇷 FR 🇫🇷FR-https15
+  - 🇩🇰 DK 🇺🇸US-https1|T#16
+  - 🇩🇪 DE 🇺🇸US-https1|T#68
+  - 🇸🇰 SK SK-https1
+  - 🇨🇷 CR CR-https4
+  - 🇭🇺 HU 🇭🇺HU-https4
+  - 🇮🇹 IT 🇮🇹IT-https2
+  - 🇫🇷 FR 🇫🇷FR-https22
+  - 🇺🇸 US 🇺🇸US-https86
+  - 🇩🇪 DE 🇩🇪DE-https35
+  - 🇫🇷 FR 🇫🇷FR-https23
+  - 🇮🇹 IT 🇮🇹IT-https3
+  - 🇺🇸 US 🇺🇸US-https96
+  - 🇱🇻 LV LV-https2
+  - 🇱🇻 LV LV-https3
+  - 🇱🇻 LV 🇺🇸US-https5|T#2
+  - 🇱🇻 LV 🇺🇸US-https1|T#1
+  - 🇱🇻 LV 🇺🇸US-https2|T
+  - 🇱🇻 LV LV-https4
   - 🇱🇻 LV LV-https5
-  - 🇱🇻 LV 🇺🇸US-https4|T#4
-  - 🇱🇻 LV 🇺🇸US-https5|T#1
+  - 🇱🇻 LV 🇺🇸US-https4|T#5
+  - 🇱🇻 LV 🇺🇸US-https1|T#23
+  - 🇱🇻 LV 🇺🇸US-https6|T#2
+  - 🇱🇻 LV 🇺🇸US-https3|T#7
   - 🇱🇻 LV LV-https6
   - 🇱🇻 LV LV-https7
-  - 🇱🇻 LV 🇺🇸US-https7|T#1
-  - 🇱🇻 LV LV-https8
-  - 🇫🇷 FR 🇫🇷FR-https17
-  - 🇷🇴 RO 🇷🇴RO-https6
-  - 🇵🇱 PL 🇺🇸US-https1|T#15
-  - 🇮🇹 IT 🇮🇹IT-https7
-  - 🇷🇸 RS 🇺🇸US-https1|T#38
+  - 🇫🇷 FR 🇫🇷FR-https24
+  - 🇱🇻 LV 🇺🇸US-https2|T#5
+  - 🇷🇴 RO 🇷🇴RO-https13
+  - 🇵🇱 PL 🇺🇸US-https1|T#14
+  - 🇮🇹 IT 🇮🇹IT-https8
+  - 🇷🇺 RU 🇷🇺RU-https1
+  - 🇷🇸 RS 🇺🇸US-https1|T#37
   - 🇮🇹 IT 🇮🇹IT-https11
-  - 🇮🇹 IT 🇮🇹IT-https12
+  - 🇺🇸 US 🇺🇸US-https108
+  - 🇭🇰 HK 🇭🇰HK-https2
   - 🇵🇾 PY PY-https1
-  - 🇰🇷 KR 🇰🇷KR-https1
-  - 🇵🇱 PL 🇵🇱PL-https3
   - 🇹🇬 TG TG-https1
+  - 🇱🇻 LV LV-https8
+  - 🇮🇩 ID 🇮🇩ID-https3
   - 🇱🇻 LV LV-https9
-  - 🇭🇰 HK 🇭🇰HK-https6
-  - 🇴🇲 OM 🇺🇸US-https1|T#176
-  - 🇺🇸 US 🇺🇸US-https86
+  - 🇭🇰 HK 🇭🇰HK-https7
   - 🇿🇦 ZA 🇿🇦ZA-https2
+  - 🇳🇦 NA NA-https1
   - 🇱🇻 LV LV-https10
   - 🇵🇰 PK 🇵🇰PK-https1
   - 🇿🇦 ZA 🇿🇦ZA-https3
-  - 🇱🇻 LV LV-https11
-  - 🇮🇩 ID 🇮🇩ID-https5
 - name: 🤖 ChatGPT
   type: select
   proxies:
