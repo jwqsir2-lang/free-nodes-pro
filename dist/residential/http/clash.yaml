@@ -1,11 +1,11 @@
 proxies:
-- name: 🇺🇸 US 🇺🇸US-https16
+- name: 🇳🇦 NA NA-https1
   type: http
-  server: 70.91.247.164
-  port: 8443
+  server: 41.205.129.179
+  port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 70.91.247.164
+  servername: 41.205.129.179
   iptype: jk
-  country_code: US
+  country_code: NA

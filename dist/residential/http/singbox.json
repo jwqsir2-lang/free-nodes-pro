@@ -1,12 +1,12 @@
 [
   {
-    "tag": "🇺🇸 US 🇺🇸US-https16",
+    "tag": "🇳🇦 NA NA-https1",
     "type": "http",
-    "server": "70.91.247.164",
-    "server_port": 8443,
+    "server": "41.205.129.179",
+    "server_port": 443,
     "tls": {
       "enabled": true,
-      "server_name": "70.91.247.164",
+      "server_name": "41.205.129.179",
       "insecure": true
     }
   }
