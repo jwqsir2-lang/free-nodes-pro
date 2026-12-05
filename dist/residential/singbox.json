@@ -37,13 +37,13 @@
   ],
   "outbounds": [
     {
-      "tag": "🇳🇦 NA NA-https1",
+      "tag": "🇴🇲 OM 🇺🇸US-https1|T#185",
       "type": "http",
-      "server": "41.205.129.179",
+      "server": "134.0.214.206",
       "server_port": 443,
       "tls": {
         "enabled": true,
-        "server_name": "41.205.129.179",
+        "server_name": "134.0.214.206",
         "insecure": true
       }
     },
@@ -54,7 +54,7 @@
         "⚡ 精选速度",
         "♻️ 自动测速",
         "direct",
-        "🇳🇦 NA NA-https1"
+        "🇴🇲 OM 🇺🇸US-https1|T#185"
       ],
       "default": "⚡ 精选速度"
     },
@@ -62,7 +62,7 @@
       "type": "urltest",
       "tag": "⚡ 精选速度",
       "outbounds": [
-        "🇳🇦 NA NA-https1"
+        "🇴🇲 OM 🇺🇸US-https1|T#185"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m"
@@ -71,7 +71,7 @@
       "type": "urltest",
       "tag": "♻️ 自动测速",
       "outbounds": [
-        "🇳🇦 NA NA-https1"
+        "🇴🇲 OM 🇺🇸US-https1|T#185"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m"

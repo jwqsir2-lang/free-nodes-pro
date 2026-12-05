@@ -4,16 +4,16 @@ log-level: warning
 external-controller: 127.0.0.1:9090
 ipv6: false
 proxies:
-- name: 🇳🇦 NA NA-https1
+- name: 🇴🇲 OM 🇺🇸US-https1|T#185
   type: http
-  server: 41.205.129.179
+  server: 134.0.214.206
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 41.205.129.179
+  servername: 134.0.214.206
   iptype: jk
-  country_code: NA
+  country_code: OM
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -21,21 +21,21 @@ proxy-groups:
   - ⚡ 精选速度
   - ♻️ 自动测速
   - DIRECT
-  - 🇳🇦 NA NA-https1
+  - 🇴🇲 OM 🇺🇸US-https1|T#185
 - name: ⚡ 精选速度
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇳🇦 NA NA-https1
+  - 🇴🇲 OM 🇺🇸US-https1|T#185
 - name: ♻️ 自动测速
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇳🇦 NA NA-https1
+  - 🇴🇲 OM 🇺🇸US-https1|T#185
 - name: 🤖 ChatGPT
   type: select
   proxies:

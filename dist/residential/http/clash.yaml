@@ -1,11 +1,11 @@
 proxies:
-- name: 🇳🇦 NA NA-https1
+- name: 🇴🇲 OM 🇺🇸US-https1|T#185
   type: http
-  server: 41.205.129.179
+  server: 134.0.214.206
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 41.205.129.179
+  servername: 134.0.214.206
   iptype: jk
-  country_code: NA
+  country_code: OM

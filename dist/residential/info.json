@@ -1,6 +1,6 @@
 {
   "app": "FreeNodesPro v2.1 (author: 无情gg)",
-  "at": "2026-12-04 02:53:08 (jk)",
+  "at": "2026-12-05 10:15:47 (jk)",
   "total": 1,
   "with_speed": 0,
   "iptype": {
@@ -12,15 +12,15 @@
     "GM": 0
   },
   "regions": {
-    "其他": 1
+    "US": 1
   },
   "nodes": [
     {
-      "name": "🇳🇦 NA NA-https1",
+      "name": "🇴🇲 OM 🇺🇸US-https1|T#185",
       "type": "http",
-      "server": "41.205.129.179",
+      "server": "134.0.214.206",
       "port": 443,
-      "delay": 1728,
+      "delay": 1444,
       "kbps": 0,
       "iptype": "jk",
       "unlock": {}
