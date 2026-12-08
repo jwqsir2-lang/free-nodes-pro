@@ -4,7 +4,17 @@ log-level: warning
 external-controller: 127.0.0.1:9090
 ipv6: false
 proxies:
-- name: 🇺🇸 US 🇺🇸US-https90
+- name: 🇺🇸 US 🇺🇸US-https52
+  type: http
+  server: 173.13.157.60
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 173.13.157.60
+  iptype: jk
+  country_code: US
+- name: 🇺🇸 US 🇺🇸US-https83
   type: http
   server: 70.91.247.164
   port: 8443
@@ -14,7 +24,17 @@ proxies:
   servername: 70.91.247.164
   iptype: jk
   country_code: US
-- name: 🇩🇪 DE 🇩🇪DE-https21
+- name: 🇲🇽 MX 🇲🇽MX-https1
+  type: http
+  server: 200.52.72.14
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 200.52.72.14
+  iptype: jk
+  country_code: MX
+- name: 🇩🇪 DE 🇩🇪DE-https27
   type: http
   server: 193.203.16.6
   port: 443
@@ -24,16 +44,16 @@ proxies:
   servername: 193.203.16.6
   iptype: jk
   country_code: DE
-- name: 🇿🇦 ZA 🇺🇸US-https1|T#164
+- name: 🇳🇦 NA NA-https1
   type: http
-  server: 198.54.223.176
+  server: 41.205.129.179
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 198.54.223.176
+  servername: 41.205.129.179
   iptype: jk
-  country_code: ZA
+  country_code: NA
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -41,27 +61,33 @@ proxy-groups:
   - ⚡ 精选速度
   - ♻️ 自动测速
   - DIRECT
-  - 🇺🇸 US 🇺🇸US-https90
-  - 🇩🇪 DE 🇩🇪DE-https21
-  - 🇿🇦 ZA 🇺🇸US-https1|T#164
+  - 🇺🇸 US 🇺🇸US-https52
+  - 🇺🇸 US 🇺🇸US-https83
+  - 🇲🇽 MX 🇲🇽MX-https1
+  - 🇩🇪 DE 🇩🇪DE-https27
+  - 🇳🇦 NA NA-https1
 - name: ⚡ 精选速度
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸 US 🇺🇸US-https90
-  - 🇩🇪 DE 🇩🇪DE-https21
-  - 🇿🇦 ZA 🇺🇸US-https1|T#164
+  - 🇺🇸 US 🇺🇸US-https52
+  - 🇺🇸 US 🇺🇸US-https83
+  - 🇲🇽 MX 🇲🇽MX-https1
+  - 🇩🇪 DE 🇩🇪DE-https27
+  - 🇳🇦 NA NA-https1
 - name: ♻️ 自动测速
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸 US 🇺🇸US-https90
-  - 🇩🇪 DE 🇩🇪DE-https21
-  - 🇿🇦 ZA 🇺🇸US-https1|T#164
+  - 🇺🇸 US 🇺🇸US-https52
+  - 🇺🇸 US 🇺🇸US-https83
+  - 🇲🇽 MX 🇲🇽MX-https1
+  - 🇩🇪 DE 🇩🇪DE-https27
+  - 🇳🇦 NA NA-https1
 - name: 🤖 ChatGPT
   type: select
   proxies:
