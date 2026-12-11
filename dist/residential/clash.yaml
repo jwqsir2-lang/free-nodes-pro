@@ -4,16 +4,16 @@ log-level: warning
 external-controller: 127.0.0.1:9090
 ipv6: false
 proxies:
-- name: 🇺🇸 US 🇺🇸US-https97
+- name: 🇩🇪 DE 🇩🇪DE-https14
   type: http
-  server: 70.91.247.164
-  port: 8443
+  server: 193.203.16.6
+  port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 70.91.247.164
+  servername: 193.203.16.6
   iptype: jk
-  country_code: US
+  country_code: DE
 - name: 🇲🇽 MX 🇲🇽MX-https1
   type: http
   server: 200.52.72.14
@@ -24,17 +24,17 @@ proxies:
   servername: 200.52.72.14
   iptype: jk
   country_code: MX
-- name: 🇩🇪 DE 🇩🇪DE-https12
+- name: 🇵🇱 PL 🇺🇸US-https3|T
   type: http
-  server: 193.203.16.6
-  port: 443
+  server: 79.188.239.45
+  port: 8443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 193.203.16.6
+  servername: 79.188.239.45
   iptype: jk
-  country_code: DE
-- name: 🇮🇹 IT 🇮🇹IT-https9
+  country_code: PL
+- name: 🇮🇹 IT 🇮🇹IT-https10
   type: http
   server: 93.42.177.250
   port: 443
@@ -44,26 +44,16 @@ proxies:
   servername: 93.42.177.250
   iptype: jk
   country_code: IT
-- name: 🇵🇱 PL 🇺🇸US-https1|T#5
+- name: 🇴🇲 OM 🇺🇸US-https1|T#140
   type: http
-  server: 79.188.239.40
-  port: 8443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 79.188.239.40
-  iptype: jk
-  country_code: PL
-- name: 🇳🇦 NA NA-https1
-  type: http
-  server: 41.205.129.179
+  server: 134.0.214.206
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 41.205.129.179
+  servername: 134.0.214.206
   iptype: jk
-  country_code: NA
+  country_code: OM
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -71,36 +61,33 @@ proxy-groups:
   - ⚡ 精选速度
   - ♻️ 自动测速
   - DIRECT
-  - 🇺🇸 US 🇺🇸US-https97
+  - 🇩🇪 DE 🇩🇪DE-https14
   - 🇲🇽 MX 🇲🇽MX-https1
-  - 🇩🇪 DE 🇩🇪DE-https12
-  - 🇮🇹 IT 🇮🇹IT-https9
-  - 🇵🇱 PL 🇺🇸US-https1|T#5
-  - 🇳🇦 NA NA-https1
+  - 🇵🇱 PL 🇺🇸US-https3|T
+  - 🇮🇹 IT 🇮🇹IT-https10
+  - 🇴🇲 OM 🇺🇸US-https1|T#140
 - name: ⚡ 精选速度
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸 US 🇺🇸US-https97
+  - 🇩🇪 DE 🇩🇪DE-https14
   - 🇲🇽 MX 🇲🇽MX-https1
-  - 🇩🇪 DE 🇩🇪DE-https12
-  - 🇮🇹 IT 🇮🇹IT-https9
-  - 🇵🇱 PL 🇺🇸US-https1|T#5
-  - 🇳🇦 NA NA-https1
+  - 🇵🇱 PL 🇺🇸US-https3|T
+  - 🇮🇹 IT 🇮🇹IT-https10
+  - 🇴🇲 OM 🇺🇸US-https1|T#140
 - name: ♻️ 自动测速
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸 US 🇺🇸US-https97
+  - 🇩🇪 DE 🇩🇪DE-https14
   - 🇲🇽 MX 🇲🇽MX-https1
-  - 🇩🇪 DE 🇩🇪DE-https12
-  - 🇮🇹 IT 🇮🇹IT-https9
-  - 🇵🇱 PL 🇺🇸US-https1|T#5
-  - 🇳🇦 NA NA-https1
+  - 🇵🇱 PL 🇺🇸US-https3|T
+  - 🇮🇹 IT 🇮🇹IT-https10
+  - 🇴🇲 OM 🇺🇸US-https1|T#140
 - name: 🤖 ChatGPT
   type: select
   proxies:

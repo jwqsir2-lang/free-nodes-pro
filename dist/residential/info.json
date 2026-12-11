@@ -1,10 +1,10 @@
 {
   "app": "FreeNodesPro v2.1 (author: 无情gg)",
-  "at": "2026-12-10 16:25:12 (jk)",
-  "total": 6,
+  "at": "2026-12-11 17:42:13 (jk)",
+  "total": 5,
   "with_speed": 0,
   "iptype": {
-    "jk": 6
+    "jk": 5
   },
   "unlock": {
     "GPT": 0,
@@ -12,17 +12,17 @@
     "GM": 0
   },
   "regions": {
-    "US": 2,
-    "其他": 3,
-    "DE": 1
+    "DE": 1,
+    "其他": 2,
+    "US": 2
   },
   "nodes": [
     {
-      "name": "🇺🇸 US 🇺🇸US-https97",
+      "name": "🇩🇪 DE 🇩🇪DE-https14",
       "type": "http",
-      "server": "70.91.247.164",
-      "port": 8443,
-      "delay": 413,
+      "server": "193.203.16.6",
+      "port": 443,
+      "delay": 518,
       "kbps": 0,
       "iptype": "jk",
       "unlock": {}
@@ -32,47 +32,37 @@
       "type": "http",
       "server": "200.52.72.14",
       "port": 443,
-      "delay": 629,
+      "delay": 612,
       "kbps": 0,
       "iptype": "jk",
       "unlock": {}
     },
     {
-      "name": "🇩🇪 DE 🇩🇪DE-https12",
+      "name": "🇵🇱 PL 🇺🇸US-https3|T",
       "type": "http",
-      "server": "193.203.16.6",
-      "port": 443,
-      "delay": 844,
+      "server": "79.188.239.45",
+      "port": 8443,
+      "delay": 914,
       "kbps": 0,
       "iptype": "jk",
       "unlock": {}
     },
     {
-      "name": "🇮🇹 IT 🇮🇹IT-https9",
+      "name": "🇮🇹 IT 🇮🇹IT-https10",
       "type": "http",
       "server": "93.42.177.250",
       "port": 443,
-      "delay": 1357,
+      "delay": 921,
       "kbps": 0,
       "iptype": "jk",
       "unlock": {}
     },
     {
-      "name": "🇵🇱 PL 🇺🇸US-https1|T#5",
+      "name": "🇴🇲 OM 🇺🇸US-https1|T#140",
       "type": "http",
-      "server": "79.188.239.40",
-      "port": 8443,
-      "delay": 1540,
-      "kbps": 0,
-      "iptype": "jk",
-      "unlock": {}
-    },
-    {
-      "name": "🇳🇦 NA NA-https1",
-      "type": "http",
-      "server": "41.205.129.179",
+      "server": "134.0.214.206",
       "port": 443,
-      "delay": 1791,
+      "delay": 1478,
       "kbps": 0,
       "iptype": "jk",
       "unlock": {}
