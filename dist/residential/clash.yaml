@@ -4,17 +4,17 @@ log-level: warning
 external-controller: 127.0.0.1:9090
 ipv6: false
 proxies:
-- name: 🇺🇸 US 🇺🇸US-https26
+- name: 🇲🇽 MX 🇲🇽MX-https1
   type: http
-  server: 70.91.247.164
-  port: 8443
+  server: 200.52.72.14
+  port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 70.91.247.164
+  servername: 200.52.72.14
   iptype: jk
-  country_code: US
-- name: 🇩🇪 DE 🇩🇪DE-https6
+  country_code: MX
+- name: 🇩🇪 DE 🇩🇪DE-https5
   type: http
   server: 193.203.16.6
   port: 443
@@ -34,6 +34,16 @@ proxies:
   servername: 185.219.159.113
   iptype: jk
   country_code: LV
+- name: 🇱🇻 LV 🇺🇸US-https9|T
+  type: http
+  server: 185.219.159.112
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 185.219.159.112
+  iptype: jk
+  country_code: LV
 - name: 🇱🇻 LV 🇺🇸US-https11|T
   type: http
   server: 185.219.159.114
@@ -44,7 +54,7 @@ proxies:
   servername: 185.219.159.114
   iptype: jk
   country_code: LV
-- name: 🇮🇹 IT 🇮🇹IT-https14
+- name: 🇮🇹 IT 🇮🇹IT-https15
   type: http
   server: 93.42.177.250
   port: 443
@@ -54,14 +64,14 @@ proxies:
   servername: 93.42.177.250
   iptype: jk
   country_code: IT
-- name: 🇿🇦 ZA 🇺🇸US-https1|T#153
+- name: 🇿🇦 ZA 🇿🇦ZA-https4
   type: http
-  server: 198.54.223.176
+  server: 196.21.60.44
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 198.54.223.176
+  servername: 196.21.60.44
   iptype: jk
   country_code: ZA
 - name: 🇳🇦 NA NA-https1
@@ -81,12 +91,13 @@ proxy-groups:
   - ⚡ 精选速度
   - ♻️ 自动测速
   - DIRECT
-  - 🇺🇸 US 🇺🇸US-https26
-  - 🇩🇪 DE 🇩🇪DE-https6
+  - 🇲🇽 MX 🇲🇽MX-https1
+  - 🇩🇪 DE 🇩🇪DE-https5
   - 🇱🇻 LV 🇺🇸US-https10|T
+  - 🇱🇻 LV 🇺🇸US-https9|T
   - 🇱🇻 LV 🇺🇸US-https11|T
-  - 🇮🇹 IT 🇮🇹IT-https14
-  - 🇿🇦 ZA 🇺🇸US-https1|T#153
+  - 🇮🇹 IT 🇮🇹IT-https15
+  - 🇿🇦 ZA 🇿🇦ZA-https4
   - 🇳🇦 NA NA-https1
 - name: ⚡ 精选速度
   type: url-test
@@ -94,12 +105,13 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸 US 🇺🇸US-https26
-  - 🇩🇪 DE 🇩🇪DE-https6
+  - 🇲🇽 MX 🇲🇽MX-https1
+  - 🇩🇪 DE 🇩🇪DE-https5
   - 🇱🇻 LV 🇺🇸US-https10|T
+  - 🇱🇻 LV 🇺🇸US-https9|T
   - 🇱🇻 LV 🇺🇸US-https11|T
-  - 🇮🇹 IT 🇮🇹IT-https14
-  - 🇿🇦 ZA 🇺🇸US-https1|T#153
+  - 🇮🇹 IT 🇮🇹IT-https15
+  - 🇿🇦 ZA 🇿🇦ZA-https4
   - 🇳🇦 NA NA-https1
 - name: ♻️ 自动测速
   type: url-test
@@ -107,12 +119,13 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸 US 🇺🇸US-https26
-  - 🇩🇪 DE 🇩🇪DE-https6
+  - 🇲🇽 MX 🇲🇽MX-https1
+  - 🇩🇪 DE 🇩🇪DE-https5
   - 🇱🇻 LV 🇺🇸US-https10|T
+  - 🇱🇻 LV 🇺🇸US-https9|T
   - 🇱🇻 LV 🇺🇸US-https11|T
-  - 🇮🇹 IT 🇮🇹IT-https14
-  - 🇿🇦 ZA 🇺🇸US-https1|T#153
+  - 🇮🇹 IT 🇮🇹IT-https15
+  - 🇿🇦 ZA 🇿🇦ZA-https4
   - 🇳🇦 NA NA-https1
 - name: 🤖 ChatGPT
   type: select
