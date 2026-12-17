@@ -1,6 +1,6 @@
 {
   "app": "FreeNodesPro v2.1 (author: 无情gg)",
-  "at": "2026-12-16 13:12:43 (jk)",
+  "at": "2026-12-17 08:05:17 (jk)",
   "total": 8,
   "with_speed": 0,
   "iptype": {
@@ -13,86 +13,86 @@
   },
   "regions": {
     "US": 5,
-    "RU": 1,
+    "DE": 1,
     "其他": 2
   },
   "nodes": [
     {
-      "name": "🇺🇸 US 🇺🇸US-https9",
+      "name": "🇺🇸 US 🇺🇸US-https31",
       "type": "http",
       "server": "70.91.247.164",
       "port": 8443,
-      "delay": 184,
+      "delay": 255,
       "kbps": 0,
       "iptype": "jk",
       "unlock": {}
     },
     {
-      "name": "🇱🇻 LV 🇺🇸US-https11|T",
+      "name": "🇩🇪 DE 🇩🇪DE-https18",
+      "type": "http",
+      "server": "193.203.16.6",
+      "port": 443,
+      "delay": 529,
+      "kbps": 0,
+      "iptype": "jk",
+      "unlock": {}
+    },
+    {
+      "name": "🇲🇽 MX 🇲🇽MX-https1",
+      "type": "http",
+      "server": "200.52.72.14",
+      "port": 443,
+      "delay": 582,
+      "kbps": 0,
+      "iptype": "jk",
+      "unlock": {}
+    },
+    {
+      "name": "🇱🇻 LV 🇺🇸US-https5|T#1",
       "type": "http",
       "server": "185.219.159.114",
       "port": 443,
-      "delay": 762,
+      "delay": 666,
       "kbps": 0,
       "iptype": "jk",
       "unlock": {}
     },
     {
-      "name": "🇱🇻 LV 🇺🇸US-https9|T",
-      "type": "http",
-      "server": "185.219.159.112",
-      "port": 443,
-      "delay": 774,
-      "kbps": 0,
-      "iptype": "jk",
-      "unlock": {}
-    },
-    {
-      "name": "🇱🇻 LV 🇺🇸US-https10|T",
+      "name": "🇱🇻 LV 🇺🇸US-https4|T#3",
       "type": "http",
       "server": "185.219.159.113",
       "port": 443,
-      "delay": 784,
+      "delay": 689,
       "kbps": 0,
       "iptype": "jk",
       "unlock": {}
     },
     {
-      "name": "🇷🇺 RU 🇷🇺RU-https4",
+      "name": "🇱🇻 LV 🇺🇸US-https3|T#7",
       "type": "http",
-      "server": "195.151.12.102",
-      "port": 30000,
-      "delay": 1073,
+      "server": "185.219.159.112",
+      "port": 443,
+      "delay": 690,
       "kbps": 0,
       "iptype": "jk",
       "unlock": {}
     },
     {
-      "name": "🇮🇹 IT 🇮🇹IT-https8",
+      "name": "🇮🇹 IT 🇮🇹IT-https9",
       "type": "http",
       "server": "93.42.177.250",
       "port": 443,
-      "delay": 1123,
+      "delay": 787,
       "kbps": 0,
       "iptype": "jk",
       "unlock": {}
     },
     {
-      "name": "🇿🇦 ZA 🇺🇸US-https1|T#120",
+      "name": "🇿🇦 ZA 🇺🇸US-https1|T#140",
       "type": "http",
       "server": "198.54.223.176",
       "port": 443,
-      "delay": 1666,
-      "kbps": 0,
-      "iptype": "jk",
-      "unlock": {}
-    },
-    {
-      "name": "🇿🇦 ZA 🇿🇦ZA-https3",
-      "type": "http",
-      "server": "196.21.60.44",
-      "port": 443,
-      "delay": 1879,
+      "delay": 1505,
       "kbps": 0,
       "iptype": "jk",
       "unlock": {}
