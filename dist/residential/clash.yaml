@@ -4,27 +4,37 @@ log-level: warning
 external-controller: 127.0.0.1:9090
 ipv6: false
 proxies:
-- name: 🇱🇻 LV 🇺🇸US-https5|T#2
+- name: 🇺🇸 US 🇺🇸US-https33
   type: http
-  server: 185.219.159.114
+  server: 70.91.247.164
+  port: 8443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 70.91.247.164
+  iptype: jk
+  country_code: US
+- name: 🇩🇪 DE 🇩🇪DE-https12
+  type: http
+  server: 193.203.16.6
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 185.219.159.114
+  servername: 193.203.16.6
   iptype: jk
-  country_code: LV
-- name: 🇱🇻 LV 🇺🇸US-https3|T#9
+  country_code: DE
+- name: 🇲🇽 MX 🇲🇽MX-https1
   type: http
-  server: 185.219.159.112
+  server: 200.52.72.14
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 185.219.159.112
+  servername: 200.52.72.14
   iptype: jk
-  country_code: LV
-- name: 🇱🇻 LV 🇺🇸US-https4|T#4
+  country_code: MX
+- name: 🇱🇻 LV 🇺🇸US-https4|T#5
   type: http
   server: 185.219.159.113
   port: 443
@@ -34,34 +44,34 @@ proxies:
   servername: 185.219.159.113
   iptype: jk
   country_code: LV
-- name: 🇮🇹 IT 🇮🇹IT-https9
+- name: 🇱🇻 LV 🇺🇸US-https5|T#3
   type: http
-  server: 93.42.177.250
+  server: 185.219.159.114
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 93.42.177.250
+  servername: 185.219.159.114
   iptype: jk
-  country_code: IT
-- name: 🇳🇦 NA NA-https1
+  country_code: LV
+- name: 🇱🇻 LV 🇺🇸US-https3|T#8
   type: http
-  server: 41.205.129.179
+  server: 185.219.159.112
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 41.205.129.179
+  servername: 185.219.159.112
   iptype: jk
-  country_code: NA
-- name: 🇿🇦 ZA 🇿🇦ZA-https6
+  country_code: LV
+- name: 🇿🇦 ZA 🇺🇸US-https1|T#143
   type: http
-  server: 196.21.60.44
+  server: 198.54.223.176
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 196.21.60.44
+  servername: 198.54.223.176
   iptype: jk
   country_code: ZA
 proxy-groups:
@@ -71,36 +81,39 @@ proxy-groups:
   - ⚡ 精选速度
   - ♻️ 自动测速
   - DIRECT
-  - 🇱🇻 LV 🇺🇸US-https5|T#2
-  - 🇱🇻 LV 🇺🇸US-https3|T#9
-  - 🇱🇻 LV 🇺🇸US-https4|T#4
-  - 🇮🇹 IT 🇮🇹IT-https9
-  - 🇳🇦 NA NA-https1
-  - 🇿🇦 ZA 🇿🇦ZA-https6
+  - 🇺🇸 US 🇺🇸US-https33
+  - 🇩🇪 DE 🇩🇪DE-https12
+  - 🇲🇽 MX 🇲🇽MX-https1
+  - 🇱🇻 LV 🇺🇸US-https4|T#5
+  - 🇱🇻 LV 🇺🇸US-https5|T#3
+  - 🇱🇻 LV 🇺🇸US-https3|T#8
+  - 🇿🇦 ZA 🇺🇸US-https1|T#143
 - name: ⚡ 精选速度
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇱🇻 LV 🇺🇸US-https5|T#2
-  - 🇱🇻 LV 🇺🇸US-https3|T#9
-  - 🇱🇻 LV 🇺🇸US-https4|T#4
-  - 🇮🇹 IT 🇮🇹IT-https9
-  - 🇳🇦 NA NA-https1
-  - 🇿🇦 ZA 🇿🇦ZA-https6
+  - 🇺🇸 US 🇺🇸US-https33
+  - 🇩🇪 DE 🇩🇪DE-https12
+  - 🇲🇽 MX 🇲🇽MX-https1
+  - 🇱🇻 LV 🇺🇸US-https4|T#5
+  - 🇱🇻 LV 🇺🇸US-https5|T#3
+  - 🇱🇻 LV 🇺🇸US-https3|T#8
+  - 🇿🇦 ZA 🇺🇸US-https1|T#143
 - name: ♻️ 自动测速
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇱🇻 LV 🇺🇸US-https5|T#2
-  - 🇱🇻 LV 🇺🇸US-https3|T#9
-  - 🇱🇻 LV 🇺🇸US-https4|T#4
-  - 🇮🇹 IT 🇮🇹IT-https9
-  - 🇳🇦 NA NA-https1
-  - 🇿🇦 ZA 🇿🇦ZA-https6
+  - 🇺🇸 US 🇺🇸US-https33
+  - 🇩🇪 DE 🇩🇪DE-https12
+  - 🇲🇽 MX 🇲🇽MX-https1
+  - 🇱🇻 LV 🇺🇸US-https4|T#5
+  - 🇱🇻 LV 🇺🇸US-https5|T#3
+  - 🇱🇻 LV 🇺🇸US-https3|T#8
+  - 🇿🇦 ZA 🇺🇸US-https1|T#143
 - name: 🤖 ChatGPT
   type: select
   proxies:

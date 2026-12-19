@@ -37,29 +37,40 @@
   ],
   "outbounds": [
     {
-      "tag": "🇱🇻 LV 🇺🇸US-https5|T#2",
+      "tag": "🇺🇸 US 🇺🇸US-https33",
       "type": "http",
-      "server": "185.219.159.114",
-      "server_port": 443,
+      "server": "70.91.247.164",
+      "server_port": 8443,
       "tls": {
         "enabled": true,
-        "server_name": "185.219.159.114",
+        "server_name": "70.91.247.164",
         "insecure": true
       }
     },
     {
-      "tag": "🇱🇻 LV 🇺🇸US-https3|T#9",
+      "tag": "🇩🇪 DE 🇩🇪DE-https12",
       "type": "http",
-      "server": "185.219.159.112",
+      "server": "193.203.16.6",
       "server_port": 443,
       "tls": {
         "enabled": true,
-        "server_name": "185.219.159.112",
+        "server_name": "193.203.16.6",
         "insecure": true
       }
     },
     {
-      "tag": "🇱🇻 LV 🇺🇸US-https4|T#4",
+      "tag": "🇲🇽 MX 🇲🇽MX-https1",
+      "type": "http",
+      "server": "200.52.72.14",
+      "server_port": 443,
+      "tls": {
+        "enabled": true,
+        "server_name": "200.52.72.14",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇱🇻 LV 🇺🇸US-https4|T#5",
       "type": "http",
       "server": "185.219.159.113",
       "server_port": 443,
@@ -70,35 +81,35 @@
       }
     },
     {
-      "tag": "🇮🇹 IT 🇮🇹IT-https9",
+      "tag": "🇱🇻 LV 🇺🇸US-https5|T#3",
       "type": "http",
-      "server": "93.42.177.250",
+      "server": "185.219.159.114",
       "server_port": 443,
       "tls": {
         "enabled": true,
-        "server_name": "93.42.177.250",
+        "server_name": "185.219.159.114",
         "insecure": true
       }
     },
     {
-      "tag": "🇳🇦 NA NA-https1",
+      "tag": "🇱🇻 LV 🇺🇸US-https3|T#8",
       "type": "http",
-      "server": "41.205.129.179",
+      "server": "185.219.159.112",
       "server_port": 443,
       "tls": {
         "enabled": true,
-        "server_name": "41.205.129.179",
+        "server_name": "185.219.159.112",
         "insecure": true
       }
     },
     {
-      "tag": "🇿🇦 ZA 🇿🇦ZA-https6",
+      "tag": "🇿🇦 ZA 🇺🇸US-https1|T#143",
       "type": "http",
-      "server": "196.21.60.44",
+      "server": "198.54.223.176",
       "server_port": 443,
       "tls": {
         "enabled": true,
-        "server_name": "196.21.60.44",
+        "server_name": "198.54.223.176",
         "insecure": true
       }
     },
@@ -109,12 +120,13 @@
         "⚡ 精选速度",
         "♻️ 自动测速",
         "direct",
-        "🇱🇻 LV 🇺🇸US-https5|T#2",
-        "🇱🇻 LV 🇺🇸US-https3|T#9",
-        "🇱🇻 LV 🇺🇸US-https4|T#4",
-        "🇮🇹 IT 🇮🇹IT-https9",
-        "🇳🇦 NA NA-https1",
-        "🇿🇦 ZA 🇿🇦ZA-https6"
+        "🇺🇸 US 🇺🇸US-https33",
+        "🇩🇪 DE 🇩🇪DE-https12",
+        "🇲🇽 MX 🇲🇽MX-https1",
+        "🇱🇻 LV 🇺🇸US-https4|T#5",
+        "🇱🇻 LV 🇺🇸US-https5|T#3",
+        "🇱🇻 LV 🇺🇸US-https3|T#8",
+        "🇿🇦 ZA 🇺🇸US-https1|T#143"
       ],
       "default": "⚡ 精选速度"
     },
@@ -122,12 +134,13 @@
       "type": "urltest",
       "tag": "⚡ 精选速度",
       "outbounds": [
-        "🇱🇻 LV 🇺🇸US-https5|T#2",
-        "🇱🇻 LV 🇺🇸US-https3|T#9",
-        "🇱🇻 LV 🇺🇸US-https4|T#4",
-        "🇮🇹 IT 🇮🇹IT-https9",
-        "🇳🇦 NA NA-https1",
-        "🇿🇦 ZA 🇿🇦ZA-https6"
+        "🇺🇸 US 🇺🇸US-https33",
+        "🇩🇪 DE 🇩🇪DE-https12",
+        "🇲🇽 MX 🇲🇽MX-https1",
+        "🇱🇻 LV 🇺🇸US-https4|T#5",
+        "🇱🇻 LV 🇺🇸US-https5|T#3",
+        "🇱🇻 LV 🇺🇸US-https3|T#8",
+        "🇿🇦 ZA 🇺🇸US-https1|T#143"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m"
@@ -136,12 +149,13 @@
       "type": "urltest",
       "tag": "♻️ 自动测速",
       "outbounds": [
-        "🇱🇻 LV 🇺🇸US-https5|T#2",
-        "🇱🇻 LV 🇺🇸US-https3|T#9",
-        "🇱🇻 LV 🇺🇸US-https4|T#4",
-        "🇮🇹 IT 🇮🇹IT-https9",
-        "🇳🇦 NA NA-https1",
-        "🇿🇦 ZA 🇿🇦ZA-https6"
+        "🇺🇸 US 🇺🇸US-https33",
+        "🇩🇪 DE 🇩🇪DE-https12",
+        "🇲🇽 MX 🇲🇽MX-https1",
+        "🇱🇻 LV 🇺🇸US-https4|T#5",
+        "🇱🇻 LV 🇺🇸US-https5|T#3",
+        "🇱🇻 LV 🇺🇸US-https3|T#8",
+        "🇿🇦 ZA 🇺🇸US-https1|T#143"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m"
