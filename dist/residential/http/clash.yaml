@@ -1,24 +1,4 @@
 proxies:
-- name: 🇺🇸 US 🇺🇸US-https33
-  type: http
-  server: 70.91.247.164
-  port: 8443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 70.91.247.164
-  iptype: jk
-  country_code: US
-- name: 🇩🇪 DE 🇩🇪DE-https12
-  type: http
-  server: 193.203.16.6
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 193.203.16.6
-  iptype: jk
-  country_code: DE
 - name: 🇲🇽 MX 🇲🇽MX-https1
   type: http
   server: 200.52.72.14
@@ -29,7 +9,17 @@ proxies:
   servername: 200.52.72.14
   iptype: jk
   country_code: MX
-- name: 🇱🇻 LV 🇺🇸US-https4|T#5
+- name: 🇩🇪 DE 🇩🇪DE-https14
+  type: http
+  server: 193.203.16.6
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 193.203.16.6
+  iptype: jk
+  country_code: DE
+- name: 🇱🇻 LV 🇺🇸US-https4|T#3
   type: http
   server: 185.219.159.113
   port: 443
@@ -39,17 +29,7 @@ proxies:
   servername: 185.219.159.113
   iptype: jk
   country_code: LV
-- name: 🇱🇻 LV 🇺🇸US-https5|T#3
-  type: http
-  server: 185.219.159.114
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 185.219.159.114
-  iptype: jk
-  country_code: LV
-- name: 🇱🇻 LV 🇺🇸US-https3|T#8
+- name: 🇱🇻 LV 🇺🇸US-https3|T#6
   type: http
   server: 185.219.159.112
   port: 443
@@ -59,13 +39,23 @@ proxies:
   servername: 185.219.159.112
   iptype: jk
   country_code: LV
-- name: 🇿🇦 ZA 🇺🇸US-https1|T#143
+- name: 🇱🇻 LV 🇺🇸US-https5|T#2
   type: http
-  server: 198.54.223.176
+  server: 185.219.159.114
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 198.54.223.176
+  servername: 185.219.159.114
   iptype: jk
-  country_code: ZA
+  country_code: LV
+- name: 🇮🇹 IT 🇮🇹IT-https8
+  type: http
+  server: 93.42.177.250
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 93.42.177.250
+  iptype: jk
+  country_code: IT
