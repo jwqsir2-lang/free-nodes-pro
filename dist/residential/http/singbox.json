@@ -1,5 +1,16 @@
 [
   {
+    "tag": "🇺🇸 US 🇺🇸US-https10",
+    "type": "http",
+    "server": "70.91.247.164",
+    "server_port": 8443,
+    "tls": {
+      "enabled": true,
+      "server_name": "70.91.247.164",
+      "insecure": true
+    }
+  },
+  {
     "tag": "🇲🇽 MX 🇲🇽MX-https1",
     "type": "http",
     "server": "200.52.72.14",
@@ -11,7 +22,7 @@
     }
   },
   {
-    "tag": "🇩🇪 DE 🇩🇪DE-https14",
+    "tag": "🇩🇪 DE 🇩🇪DE-https17",
     "type": "http",
     "server": "193.203.16.6",
     "server_port": 443,
@@ -22,29 +33,7 @@
     }
   },
   {
-    "tag": "🇱🇻 LV 🇺🇸US-https4|T#3",
-    "type": "http",
-    "server": "185.219.159.113",
-    "server_port": 443,
-    "tls": {
-      "enabled": true,
-      "server_name": "185.219.159.113",
-      "insecure": true
-    }
-  },
-  {
-    "tag": "🇱🇻 LV 🇺🇸US-https3|T#6",
-    "type": "http",
-    "server": "185.219.159.112",
-    "server_port": 443,
-    "tls": {
-      "enabled": true,
-      "server_name": "185.219.159.112",
-      "insecure": true
-    }
-  },
-  {
-    "tag": "🇱🇻 LV 🇺🇸US-https5|T#2",
+    "tag": "🇱🇻 LV 🇺🇸US-https5|T#1",
     "type": "http",
     "server": "185.219.159.114",
     "server_port": 443,
@@ -55,13 +44,63 @@
     }
   },
   {
-    "tag": "🇮🇹 IT 🇮🇹IT-https8",
+    "tag": "🇱🇻 LV 🇺🇸US-https3|T#5",
+    "type": "http",
+    "server": "185.219.159.112",
+    "server_port": 443,
+    "tls": {
+      "enabled": true,
+      "server_name": "185.219.159.112",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇱🇻 LV 🇺🇸US-https4|T#2",
+    "type": "http",
+    "server": "185.219.159.113",
+    "server_port": 443,
+    "tls": {
+      "enabled": true,
+      "server_name": "185.219.159.113",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇺🇸 US 🇺🇸US-https1|T#144",
+    "type": "http",
+    "server": "50.184.176.222",
+    "server_port": 8090,
+    "tls": {
+      "enabled": true,
+      "server_name": "50.184.176.222",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇳🇱 NL 🇳🇱NL-http1",
+    "type": "http",
+    "server": "109.172.80.158",
+    "server_port": 443
+  },
+  {
+    "tag": "🇮🇹 IT 🇮🇹IT-https5",
     "type": "http",
     "server": "93.42.177.250",
     "server_port": 443,
     "tls": {
       "enabled": true,
       "server_name": "93.42.177.250",
+      "insecure": true
+    }
+  },
+  {
+    "tag": "🇿🇦 ZA 🇺🇸US-https1|T#105",
+    "type": "http",
+    "server": "198.54.223.176",
+    "server_port": 443,
+    "tls": {
+      "enabled": true,
+      "server_name": "198.54.223.176",
       "insecure": true
     }
   }
