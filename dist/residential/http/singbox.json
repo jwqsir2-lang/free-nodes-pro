@@ -1,6 +1,6 @@
 [
   {
-    "tag": "🇺🇸 US 🇺🇸US-https24",
+    "tag": "🇺🇸 US 🇺🇸US-https11",
     "type": "http",
     "server": "70.91.247.164",
     "server_port": 8443,
@@ -11,7 +11,7 @@
     }
   },
   {
-    "tag": "🇺🇸 US 🇺🇸US-https1|T#177",
+    "tag": "🇺🇸 US 🇺🇸US-https1|T#152",
     "type": "http",
     "server": "50.184.176.222",
     "server_port": 8090,
@@ -22,36 +22,9 @@
     }
   },
   {
-    "tag": "🇱🇻 LV 🇺🇸US-https4|T#2",
+    "tag": "🇻🇳 VN 🇻🇳VN-http1",
     "type": "http",
-    "server": "185.219.159.113",
-    "server_port": 443,
-    "tls": {
-      "enabled": true,
-      "server_name": "185.219.159.113",
-      "insecure": true
-    }
-  },
-  {
-    "tag": "🇱🇻 LV 🇺🇸US-https5|T#1",
-    "type": "http",
-    "server": "185.219.159.114",
-    "server_port": 443,
-    "tls": {
-      "enabled": true,
-      "server_name": "185.219.159.114",
-      "insecure": true
-    }
-  },
-  {
-    "tag": "🇱🇻 LV 🇺🇸US-https3|T#4",
-    "type": "http",
-    "server": "185.219.159.112",
-    "server_port": 443,
-    "tls": {
-      "enabled": true,
-      "server_name": "185.219.159.112",
-      "insecure": true
-    }
+    "server": "103.161.16.194",
+    "server_port": 60099
   }
 ]

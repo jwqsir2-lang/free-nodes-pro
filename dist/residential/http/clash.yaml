@@ -1,5 +1,5 @@
 proxies:
-- name: 🇺🇸 US 🇺🇸US-https24
+- name: 🇺🇸 US 🇺🇸US-https11
   type: http
   server: 70.91.247.164
   port: 8443
@@ -9,7 +9,7 @@ proxies:
   servername: 70.91.247.164
   iptype: jk
   country_code: US
-- name: 🇺🇸 US 🇺🇸US-https1|T#177
+- name: 🇺🇸 US 🇺🇸US-https1|T#152
   type: http
   server: 50.184.176.222
   port: 8090
@@ -19,33 +19,10 @@ proxies:
   servername: 50.184.176.222
   iptype: jk
   country_code: US
-- name: 🇱🇻 LV 🇺🇸US-https4|T#2
+- name: 🇻🇳 VN 🇻🇳VN-http1
   type: http
-  server: 185.219.159.113
-  port: 443
+  server: 103.161.16.194
+  port: 60099
   udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 185.219.159.113
   iptype: jk
-  country_code: LV
-- name: 🇱🇻 LV 🇺🇸US-https5|T#1
-  type: http
-  server: 185.219.159.114
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 185.219.159.114
-  iptype: jk
-  country_code: LV
-- name: 🇱🇻 LV 🇺🇸US-https3|T#4
-  type: http
-  server: 185.219.159.112
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 185.219.159.112
-  iptype: jk
-  country_code: LV
+  country_code: VN
