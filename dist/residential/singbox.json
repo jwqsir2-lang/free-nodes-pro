@@ -37,7 +37,7 @@
   ],
   "outbounds": [
     {
-      "tag": "🇺🇸 US 🇺🇸US-https11",
+      "tag": "🇺🇸 US 🇺🇸US-https49",
       "type": "http",
       "server": "70.91.247.164",
       "server_port": 8443,
@@ -48,21 +48,37 @@
       }
     },
     {
-      "tag": "🇺🇸 US 🇺🇸US-https1|T#152",
+      "tag": "🇲🇽 MX 🇲🇽MX-https1",
       "type": "http",
-      "server": "50.184.176.222",
-      "server_port": 8090,
+      "server": "200.52.72.14",
+      "server_port": 443,
       "tls": {
         "enabled": true,
-        "server_name": "50.184.176.222",
+        "server_name": "200.52.72.14",
         "insecure": true
       }
     },
     {
-      "tag": "🇻🇳 VN 🇻🇳VN-http1",
+      "tag": "🇱🇻 LV 🇺🇸US-https1|T#151",
       "type": "http",
-      "server": "103.161.16.194",
-      "server_port": 60099
+      "server": "185.219.159.139",
+      "server_port": 443,
+      "tls": {
+        "enabled": true,
+        "server_name": "185.219.159.139",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇿🇦 ZA 🇿🇦ZA-https4",
+      "type": "http",
+      "server": "196.21.60.44",
+      "server_port": 443,
+      "tls": {
+        "enabled": true,
+        "server_name": "196.21.60.44",
+        "insecure": true
+      }
     },
     {
       "type": "selector",
@@ -71,9 +87,10 @@
         "⚡ 精选速度",
         "♻️ 自动测速",
         "direct",
-        "🇺🇸 US 🇺🇸US-https11",
-        "🇺🇸 US 🇺🇸US-https1|T#152",
-        "🇻🇳 VN 🇻🇳VN-http1"
+        "🇺🇸 US 🇺🇸US-https49",
+        "🇲🇽 MX 🇲🇽MX-https1",
+        "🇱🇻 LV 🇺🇸US-https1|T#151",
+        "🇿🇦 ZA 🇿🇦ZA-https4"
       ],
       "default": "⚡ 精选速度"
     },
@@ -81,9 +98,10 @@
       "type": "urltest",
       "tag": "⚡ 精选速度",
       "outbounds": [
-        "🇺🇸 US 🇺🇸US-https11",
-        "🇺🇸 US 🇺🇸US-https1|T#152",
-        "🇻🇳 VN 🇻🇳VN-http1"
+        "🇺🇸 US 🇺🇸US-https49",
+        "🇲🇽 MX 🇲🇽MX-https1",
+        "🇱🇻 LV 🇺🇸US-https1|T#151",
+        "🇿🇦 ZA 🇿🇦ZA-https4"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m"
@@ -92,9 +110,10 @@
       "type": "urltest",
       "tag": "♻️ 自动测速",
       "outbounds": [
-        "🇺🇸 US 🇺🇸US-https11",
-        "🇺🇸 US 🇺🇸US-https1|T#152",
-        "🇻🇳 VN 🇻🇳VN-http1"
+        "🇺🇸 US 🇺🇸US-https49",
+        "🇲🇽 MX 🇲🇽MX-https1",
+        "🇱🇻 LV 🇺🇸US-https1|T#151",
+        "🇿🇦 ZA 🇿🇦ZA-https4"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m"
