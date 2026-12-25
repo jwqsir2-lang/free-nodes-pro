@@ -16,6 +16,7 @@ from exporters import build_all
 from iptype import RESIDENTIAL, lookup_ips, tag_proxies
 from parsers import (clean, dedupe, parse_base64_sub, parse_clash_yaml,
                      parse_iplist)
+from screen import is_cn_ip, is_private_ip, screen_http
 from tester import Mihomo, TLS_LIKELY_PORTS, udp_egress_ok
 
 # ---- 预算上限（保证轻量、不打扰电脑）------------------------------------
@@ -225,26 +226,42 @@ def run(on_log=log, on_progress=None, workdir=None, kernel_path=None, quick=True
         _n_http = max(1, MAX_CANDIDATES - _n_other)
         cands = _other[:_n_other] + _http[:_n_http]
     on_log(f"展开 HTTP 变体后 {len(cands)} 个待测")
-    m = Mihomo(cands, workdir, concurrency=CONCURRENCY)
-    try:
-        on_log(f"校验配置并启动 mihomo（{len(cands)} 个节点）…")
-        m.start(k)
-        on_log(f"开始延迟测试（并发 {CONCURRENCY}，超时 3 秒）…")
-        delays = m.delay_batch([p["name"] for p in m.proxies],
-                               on_done=lambda done, total, ok: on_progress and on_progress(
-                                   f"延迟测试 {done}/{total}，可用 {ok}"))
-    finally:
-        m.stop()
+    # ---- node-tool 筛选机制: 砍国内 -> TCP -> 真代理验证 -> 并发流测速 -> 按速度排
+    http_cands = [p for p in cands if p.get("type") == "http"]
+    other_cands = [p for p in cands if p.get("type") != "http"
+                   and not is_private_ip(p["server"]) and not is_cn_ip(p["server"])]
+    on_log(f"筛选: http {len(http_cands)} 个走直连四阶段, 其他协议 {len(other_cands)} 个走 mihomo")
+    alive = screen_http(http_cands, on_log=on_log, on_progress=on_progress)
 
-    alive = [p for p in m.proxies if p["name"] in delays]
-    for p in alive:
-        p["_delay"] = delays[p["name"]]
-    alive.sort(key=lambda p: p["_delay"])
-    on_log(f"延迟测试完成：{len(alive)}/{len(m.proxies)} 可用，"
-           f"最快 {alive[0]['_delay']}ms" if alive else "延迟测试完成：0 个可用")
+    if other_cands:
+        m = Mihomo(other_cands, workdir, concurrency=CONCURRENCY)
+        try:
+            on_log(f"校验配置并启动 mihomo（{len(other_cands)} 个其他协议节点）…")
+            m.start(k)
+            delays = m.delay_batch(
+                [p["name"] for p in m.proxies],
+                on_done=lambda done, total, ok: on_progress and on_progress(
+                    f"其他协议延迟验证 {done}/{total}，可用 {ok}"))
+            others = [p for p in m.proxies if p["name"] in delays]
+            for p in others:
+                p["_delay"] = delays[p["name"]]
+            others.sort(key=lambda p: p["_delay"])
+            # 只给延迟最低的 60 个测速 (串行切换, 再多太慢), 没速度的不进精选
+            top = others[:60]
+            on_log(f"其他协议可用 {len(others)}, 对延迟最低 {len(top)} 个测速…")
+            for i, p in enumerate(top, 1):
+                p["_kbps"] = m.measure_speed(p["name"])
+                p.setdefault("_unlock", {})
+                on_progress and on_progress(f"其他协议测速 {i}/{len(top)}")
+            alive += [p for p in top if (p.get("_kbps") or 0) > 1]
+        finally:
+            m.stop()
 
+    alive.sort(key=lambda p: (-(p.get("_kbps") or 0), p.get("_delay", 9999)))
+    on_log(f"筛选完成: {len(alive)} 个有真实速度"
+           + (f", 最快 {alive[0]['_kbps']:.0f}KB/s" if alive else ""))
     if not alive:
-        raise RuntimeError("没有任何节点通过延迟测试")
+        raise RuntimeError("没有任何节点通过筛选 (真代理验证+测速)")
 
     # 3.5 IP 类型检测（jk/机房/移动）——只查存活节点，免费 API 限速也够用
     #     机房 IP 一眼就被流媒体认出来，jk 是稀缺资源，单出一份订阅。
@@ -265,14 +282,10 @@ def run(on_log=log, on_progress=None, workdir=None, kernel_path=None, quick=True
             for p in alive:
                 p["iptype"] = "未知"
 
-    # 4. 真测速 + 解锁（默认跳过，用 speed_test() 手动触发）
-    if not quick:
-        final = speed_test(alive, workdir, k, on_log=on_log, on_progress=on_progress)
-    else:
-        final = alive
-        for p in final:
-            p.setdefault("_kbps", None)
-            p.setdefault("_unlock", {})
+    # 4. 筛选阶段已含真测速, 直接导出 (按速度排序)
+    final = alive
+    for p in final:
+        p.setdefault("_unlock", {})
 
     info = build_all(final, out_dir, meta={
         "at": datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")})

@@ -24,7 +24,7 @@ DELAY_URL = "https://www.gstatic.com/generate_204"
 DELAY_TIMEOUT_MS = 2000
 
 # 下载测速：拉一个 ~2MB 的 Cloudflare 文件，3 秒内能下多少算多少
-SPEED_URL = "https://speed.cloudflare.com/__down?bytes=3000000"
+SPEED_URL = "http://cachefly.cachefly.net/10mb.test"
 SPEED_TIMEOUT = 6.0
 SPEED_MIN_KBPS = 300  # 低于 300KB/s 算“慢速”，不进精选
 
