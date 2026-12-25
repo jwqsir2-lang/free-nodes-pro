@@ -147,7 +147,7 @@ def throughput(p, streams=4, dur=2.0):
 
 
 def screen_http(proxies, on_log=lambda m: None, on_progress=None,
-                streams=4, batch=10):
+                streams=4, batch=20):
     """http 代理四阶段筛选, 返回按速度排序、kbps>1 的列表。"""
     pool = [p for p in proxies
             if not is_private_ip(p["server"]) and not is_cn_ip(p["server"])]
@@ -174,6 +174,10 @@ def screen_http(proxies, on_log=lambda m: None, on_progress=None,
         on_progress and on_progress(f"代理验证 {min(i + 60, len(alive))}/{len(alive)}")
     on_log(f"阶段2 真代理可用: {len(good)}")
 
+    # 只给延迟最低的 300 个测速, 否则云端一轮跑一小时以上
+    good.sort(key=lambda p: p["_delay"])
+    good = good[:300]
+    on_log(f"阶段3 测速候选(延迟最低): {len(good)}")
     results = []
     for i in range(0, len(good), batch):
         b = good[i:i + batch]
