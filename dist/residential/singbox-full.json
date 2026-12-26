@@ -37,28 +37,6 @@
   ],
   "outbounds": [
     {
-      "tag": "🇺🇸 US 🇺🇸US-https9",
-      "type": "http",
-      "server": "70.91.247.164",
-      "server_port": 8443,
-      "tls": {
-        "enabled": true,
-        "server_name": "70.91.247.164",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇩🇪 DE 🇩🇪DE-https4",
-      "type": "http",
-      "server": "193.203.16.6",
-      "server_port": 443,
-      "tls": {
-        "enabled": true,
-        "server_name": "193.203.16.6",
-        "insecure": true
-      }
-    },
-    {
       "tag": "🇲🇽 MX 🇲🇽MX-https1",
       "type": "http",
       "server": "200.52.72.14",
@@ -70,51 +48,13 @@
       }
     },
     {
-      "tag": "🇿🇦 ZA 🇺🇸US-https1|T#103",
-      "type": "http",
-      "server": "198.54.223.176",
-      "server_port": 443,
-      "tls": {
-        "enabled": true,
-        "server_name": "198.54.223.176",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇿🇦 ZA 🇿🇦ZA-https3",
-      "type": "http",
-      "server": "196.21.60.44",
-      "server_port": 443,
-      "tls": {
-        "enabled": true,
-        "server_name": "196.21.60.44",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇱🇻 LV 🇺🇸US-https1|T#151",
-      "type": "http",
-      "server": "185.219.159.139",
-      "server_port": 443,
-      "tls": {
-        "enabled": true,
-        "server_name": "185.219.159.139",
-        "insecure": true
-      }
-    },
-    {
       "type": "selector",
       "tag": "🚀 节点选择",
       "outbounds": [
         "⚡ 精选速度",
         "♻️ 自动测速",
         "direct",
-        "🇺🇸 US 🇺🇸US-https9",
-        "🇩🇪 DE 🇩🇪DE-https4",
-        "🇲🇽 MX 🇲🇽MX-https1",
-        "🇿🇦 ZA 🇺🇸US-https1|T#103",
-        "🇿🇦 ZA 🇿🇦ZA-https3",
-        "🇱🇻 LV 🇺🇸US-https1|T#151"
+        "🇲🇽 MX 🇲🇽MX-https1"
       ],
       "default": "⚡ 精选速度"
     },
@@ -122,12 +62,7 @@
       "type": "urltest",
       "tag": "⚡ 精选速度",
       "outbounds": [
-        "🇺🇸 US 🇺🇸US-https9",
-        "🇩🇪 DE 🇩🇪DE-https4",
-        "🇲🇽 MX 🇲🇽MX-https1",
-        "🇿🇦 ZA 🇺🇸US-https1|T#103",
-        "🇿🇦 ZA 🇿🇦ZA-https3",
-        "🇱🇻 LV 🇺🇸US-https1|T#151"
+        "🇲🇽 MX 🇲🇽MX-https1"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m"
@@ -136,12 +71,7 @@
       "type": "urltest",
       "tag": "♻️ 自动测速",
       "outbounds": [
-        "🇺🇸 US 🇺🇸US-https9",
-        "🇩🇪 DE 🇩🇪DE-https4",
-        "🇲🇽 MX 🇲🇽MX-https1",
-        "🇿🇦 ZA 🇺🇸US-https1|T#103",
-        "🇿🇦 ZA 🇿🇦ZA-https3",
-        "🇱🇻 LV 🇺🇸US-https1|T#151"
+        "🇲🇽 MX 🇲🇽MX-https1"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m"
