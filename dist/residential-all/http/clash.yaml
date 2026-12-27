@@ -1,15 +1,19 @@
 proxies:
-- name: 🇺🇸 US 🇺🇸US-https2
+- name: 🇺🇸 US 🇺🇸US-http1
   type: http
-  server: 74.103.66.18
-  port: 443
+  server: 12.50.107.216
+  port: 80
   udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 74.103.66.18
   iptype: jk
   country_code: US
-- name: 🇩🇰 DK 🇺🇸US-https1|T#35
+- name: 🇺🇸 US 🇺🇸US-http2
+  type: http
+  server: 12.50.107.222
+  port: 80
+  udp: false
+  iptype: jk
+  country_code: US
+- name: 🇩🇰 DK 🇺🇸US-https1|T#34
   type: http
   server: 87.238.253.66
   port: 443
@@ -19,16 +23,16 @@ proxies:
   servername: 87.238.253.66
   iptype: jk
   country_code: DK
-- name: 🇫🇷 FR 🇫🇷FR-https2
+- name: 🇩🇪 DE 🇺🇸US-https1|T#35
   type: http
-  server: 82.64.46.151
+  server: 198.40.90.50
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 82.64.46.151
+  servername: 198.40.90.50
   iptype: jk
-  country_code: FR
+  country_code: DE
 - name: 🇱🇻 LV LV-https1
   type: http
   server: 89.111.28.74
@@ -49,16 +53,26 @@ proxies:
   servername: 193.226.205.54
   iptype: jk
   country_code: HU
-- name: 🇮🇹 IT 🇮🇹IT-https2
+- name: 🇨🇷 CR CR-https1
   type: http
-  server: 93.63.43.131
+  server: 138.118.81.189
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 93.63.43.131
+  servername: 138.118.81.189
   iptype: jk
-  country_code: IT
+  country_code: CR
+- name: 🇵🇱 PL 🇺🇸US-https1|T#43
+  type: http
+  server: 213.241.124.228
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 213.241.124.228
+  iptype: jk
+  country_code: PL
 - name: 🇲🇽 MX 🇲🇽MX-https1
   type: http
   server: 200.52.72.14
@@ -69,16 +83,16 @@ proxies:
   servername: 200.52.72.14
   iptype: jk
   country_code: MX
-- name: 🇵🇱 PL 🇺🇸US-https1|T#42
+- name: 🇮🇹 IT 🇮🇹IT-https2
   type: http
-  server: 213.241.124.228
+  server: 93.63.43.131
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 213.241.124.228
+  servername: 93.63.43.131
   iptype: jk
-  country_code: PL
+  country_code: IT
 - name: 🇮🇹 IT 🇮🇹IT-https3
   type: http
   server: 195.231.110.164
@@ -109,7 +123,7 @@ proxies:
   servername: 83.103.36.213
   iptype: jk
   country_code: IT
-- name: 🇷🇸 RS 🇺🇸US-https1|T#57
+- name: 🇷🇸 RS 🇺🇸US-https1|T#52
   type: http
   server: 212.200.119.174
   port: 443

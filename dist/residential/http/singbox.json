@@ -1,5 +1,11 @@
 [
   {
+    "tag": "🇺🇸 US 🇺🇸US-http1",
+    "type": "http",
+    "server": "12.50.107.216",
+    "server_port": 80
+  },
+  {
     "tag": "🇲🇽 MX 🇲🇽MX-https1",
     "type": "http",
     "server": "200.52.72.14",

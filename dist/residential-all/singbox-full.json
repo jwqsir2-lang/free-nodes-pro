@@ -37,18 +37,19 @@
   ],
   "outbounds": [
     {
-      "tag": "🇺🇸 US 🇺🇸US-https2",
+      "tag": "🇺🇸 US 🇺🇸US-http1",
       "type": "http",
-      "server": "74.103.66.18",
-      "server_port": 443,
-      "tls": {
-        "enabled": true,
-        "server_name": "74.103.66.18",
-        "insecure": true
-      }
+      "server": "12.50.107.216",
+      "server_port": 80
     },
     {
-      "tag": "🇩🇰 DK 🇺🇸US-https1|T#35",
+      "tag": "🇺🇸 US 🇺🇸US-http2",
+      "type": "http",
+      "server": "12.50.107.222",
+      "server_port": 80
+    },
+    {
+      "tag": "🇩🇰 DK 🇺🇸US-https1|T#34",
       "type": "http",
       "server": "87.238.253.66",
       "server_port": 443,
@@ -59,13 +60,13 @@
       }
     },
     {
-      "tag": "🇫🇷 FR 🇫🇷FR-https2",
+      "tag": "🇩🇪 DE 🇺🇸US-https1|T#35",
       "type": "http",
-      "server": "82.64.46.151",
+      "server": "198.40.90.50",
       "server_port": 443,
       "tls": {
         "enabled": true,
-        "server_name": "82.64.46.151",
+        "server_name": "198.40.90.50",
         "insecure": true
       }
     },
@@ -92,13 +93,24 @@
       }
     },
     {
-      "tag": "🇮🇹 IT 🇮🇹IT-https2",
+      "tag": "🇨🇷 CR CR-https1",
       "type": "http",
-      "server": "93.63.43.131",
+      "server": "138.118.81.189",
       "server_port": 443,
       "tls": {
         "enabled": true,
-        "server_name": "93.63.43.131",
+        "server_name": "138.118.81.189",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇵🇱 PL 🇺🇸US-https1|T#43",
+      "type": "http",
+      "server": "213.241.124.228",
+      "server_port": 443,
+      "tls": {
+        "enabled": true,
+        "server_name": "213.241.124.228",
         "insecure": true
       }
     },
@@ -114,13 +126,13 @@
       }
     },
     {
-      "tag": "🇵🇱 PL 🇺🇸US-https1|T#42",
+      "tag": "🇮🇹 IT 🇮🇹IT-https2",
       "type": "http",
-      "server": "213.241.124.228",
+      "server": "93.63.43.131",
       "server_port": 443,
       "tls": {
         "enabled": true,
-        "server_name": "213.241.124.228",
+        "server_name": "93.63.43.131",
         "insecure": true
       }
     },
@@ -158,7 +170,7 @@
       }
     },
     {
-      "tag": "🇷🇸 RS 🇺🇸US-https1|T#57",
+      "tag": "🇷🇸 RS 🇺🇸US-https1|T#52",
       "type": "http",
       "server": "212.200.119.174",
       "server_port": 443,
@@ -175,18 +187,20 @@
         "⚡ 精选速度",
         "♻️ 自动测速",
         "direct",
-        "🇺🇸 US 🇺🇸US-https2",
-        "🇩🇰 DK 🇺🇸US-https1|T#35",
-        "🇫🇷 FR 🇫🇷FR-https2",
+        "🇺🇸 US 🇺🇸US-http1",
+        "🇺🇸 US 🇺🇸US-http2",
+        "🇩🇰 DK 🇺🇸US-https1|T#34",
+        "🇩🇪 DE 🇺🇸US-https1|T#35",
         "🇱🇻 LV LV-https1",
         "🇭🇺 HU 🇭🇺HU-https1",
-        "🇮🇹 IT 🇮🇹IT-https2",
+        "🇨🇷 CR CR-https1",
+        "🇵🇱 PL 🇺🇸US-https1|T#43",
         "🇲🇽 MX 🇲🇽MX-https1",
-        "🇵🇱 PL 🇺🇸US-https1|T#42",
+        "🇮🇹 IT 🇮🇹IT-https2",
         "🇮🇹 IT 🇮🇹IT-https3",
         "🇮🇹 IT 🇮🇹IT-https4",
         "🇮🇹 IT 🇮🇹IT-https5",
-        "🇷🇸 RS 🇺🇸US-https1|T#57"
+        "🇷🇸 RS 🇺🇸US-https1|T#52"
       ],
       "default": "⚡ 精选速度"
     },
@@ -194,18 +208,20 @@
       "type": "urltest",
       "tag": "⚡ 精选速度",
       "outbounds": [
-        "🇺🇸 US 🇺🇸US-https2",
-        "🇩🇰 DK 🇺🇸US-https1|T#35",
-        "🇫🇷 FR 🇫🇷FR-https2",
+        "🇺🇸 US 🇺🇸US-http1",
+        "🇺🇸 US 🇺🇸US-http2",
+        "🇩🇰 DK 🇺🇸US-https1|T#34",
+        "🇩🇪 DE 🇺🇸US-https1|T#35",
         "🇱🇻 LV LV-https1",
         "🇭🇺 HU 🇭🇺HU-https1",
-        "🇮🇹 IT 🇮🇹IT-https2",
+        "🇨🇷 CR CR-https1",
+        "🇵🇱 PL 🇺🇸US-https1|T#43",
         "🇲🇽 MX 🇲🇽MX-https1",
-        "🇵🇱 PL 🇺🇸US-https1|T#42",
+        "🇮🇹 IT 🇮🇹IT-https2",
         "🇮🇹 IT 🇮🇹IT-https3",
         "🇮🇹 IT 🇮🇹IT-https4",
         "🇮🇹 IT 🇮🇹IT-https5",
-        "🇷🇸 RS 🇺🇸US-https1|T#57"
+        "🇷🇸 RS 🇺🇸US-https1|T#52"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m"
@@ -214,18 +230,20 @@
       "type": "urltest",
       "tag": "♻️ 自动测速",
       "outbounds": [
-        "🇺🇸 US 🇺🇸US-https2",
-        "🇩🇰 DK 🇺🇸US-https1|T#35",
-        "🇫🇷 FR 🇫🇷FR-https2",
+        "🇺🇸 US 🇺🇸US-http1",
+        "🇺🇸 US 🇺🇸US-http2",
+        "🇩🇰 DK 🇺🇸US-https1|T#34",
+        "🇩🇪 DE 🇺🇸US-https1|T#35",
         "🇱🇻 LV LV-https1",
         "🇭🇺 HU 🇭🇺HU-https1",
-        "🇮🇹 IT 🇮🇹IT-https2",
+        "🇨🇷 CR CR-https1",
+        "🇵🇱 PL 🇺🇸US-https1|T#43",
         "🇲🇽 MX 🇲🇽MX-https1",
-        "🇵🇱 PL 🇺🇸US-https1|T#42",
+        "🇮🇹 IT 🇮🇹IT-https2",
         "🇮🇹 IT 🇮🇹IT-https3",
         "🇮🇹 IT 🇮🇹IT-https4",
         "🇮🇹 IT 🇮🇹IT-https5",
-        "🇷🇸 RS 🇺🇸US-https1|T#57"
+        "🇷🇸 RS 🇺🇸US-https1|T#52"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m"

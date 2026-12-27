@@ -1,10 +1,10 @@
 {
   "app": "FreeNodesPro v2.2 (author: 无情gg)",
-  "at": "2026-12-26 08:17:33 (jk 全量)",
-  "total": 12,
-  "with_speed": 12,
+  "at": "2026-12-27 08:21:11 (jk 全量)",
+  "total": 14,
+  "with_speed": 14,
   "iptype": {
-    "jk": 12
+    "jk": 14
   },
   "unlock": {
     "GPT": 0,
@@ -12,37 +12,46 @@
     "GM": 0
   },
   "regions": {
-    "US": 4,
-    "FR": 1,
-    "其他": 7
+    "US": 6,
+    "其他": 8
   },
   "nodes": [
     {
-      "name": "🇺🇸 US 🇺🇸US-https2",
+      "name": "🇺🇸 US 🇺🇸US-http1",
       "type": "http",
-      "server": "74.103.66.18",
-      "port": 443,
-      "delay": 67,
+      "server": "12.50.107.216",
+      "port": 80,
+      "delay": 69,
       "kbps": 20480,
       "iptype": "jk",
       "unlock": {}
     },
     {
-      "name": "🇩🇰 DK 🇺🇸US-https1|T#35",
+      "name": "🇺🇸 US 🇺🇸US-http2",
+      "type": "http",
+      "server": "12.50.107.222",
+      "port": 80,
+      "delay": 76,
+      "kbps": 20480,
+      "iptype": "jk",
+      "unlock": {}
+    },
+    {
+      "name": "🇩🇰 DK 🇺🇸US-https1|T#34",
       "type": "http",
       "server": "87.238.253.66",
       "port": 443,
-      "delay": 424,
+      "delay": 400,
       "kbps": 20480,
       "iptype": "jk",
       "unlock": {}
     },
     {
-      "name": "🇫🇷 FR 🇫🇷FR-https2",
+      "name": "🇩🇪 DE 🇺🇸US-https1|T#35",
       "type": "http",
-      "server": "82.64.46.151",
+      "server": "198.40.90.50",
       "port": 443,
-      "delay": 449,
+      "delay": 400,
       "kbps": 20480,
       "iptype": "jk",
       "unlock": {}
@@ -52,7 +61,7 @@
       "type": "http",
       "server": "89.111.28.74",
       "port": 443,
-      "delay": 502,
+      "delay": 524,
       "kbps": 20480,
       "iptype": "jk",
       "unlock": {}
@@ -62,18 +71,28 @@
       "type": "http",
       "server": "193.226.205.54",
       "port": 443,
-      "delay": 455,
-      "kbps": 13330,
+      "delay": 475,
+      "kbps": 13942,
       "iptype": "jk",
       "unlock": {}
     },
     {
-      "name": "🇮🇹 IT 🇮🇹IT-https2",
+      "name": "🇨🇷 CR CR-https1",
       "type": "http",
-      "server": "93.63.43.131",
+      "server": "138.118.81.189",
       "port": 443,
-      "delay": 505,
-      "kbps": 11890,
+      "delay": 465,
+      "kbps": 13163,
+      "iptype": "jk",
+      "unlock": {}
+    },
+    {
+      "name": "🇵🇱 PL 🇺🇸US-https1|T#43",
+      "type": "http",
+      "server": "213.241.124.228",
+      "port": 443,
+      "delay": 464,
+      "kbps": 11976,
       "iptype": "jk",
       "unlock": {}
     },
@@ -82,18 +101,18 @@
       "type": "http",
       "server": "200.52.72.14",
       "port": 443,
-      "delay": 489,
-      "kbps": 11658,
+      "delay": 509,
+      "kbps": 10931,
       "iptype": "jk",
       "unlock": {}
     },
     {
-      "name": "🇵🇱 PL 🇺🇸US-https1|T#42",
+      "name": "🇮🇹 IT 🇮🇹IT-https2",
       "type": "http",
-      "server": "213.241.124.228",
+      "server": "93.63.43.131",
       "port": 443,
-      "delay": 453,
-      "kbps": 11403,
+      "delay": 501,
+      "kbps": 9120,
       "iptype": "jk",
       "unlock": {}
     },
@@ -102,8 +121,8 @@
       "type": "http",
       "server": "195.231.110.164",
       "port": 8448,
-      "delay": 502,
-      "kbps": 8945,
+      "delay": 467,
+      "kbps": 8351,
       "iptype": "jk",
       "unlock": {}
     },
@@ -112,8 +131,8 @@
       "type": "http",
       "server": "195.231.110.164",
       "port": 443,
-      "delay": 482,
-      "kbps": 8723,
+      "delay": 464,
+      "kbps": 8102,
       "iptype": "jk",
       "unlock": {}
     },
@@ -122,18 +141,18 @@
       "type": "http",
       "server": "83.103.36.213",
       "port": 443,
-      "delay": 420,
-      "kbps": 3700,
+      "delay": 441,
+      "kbps": 3829,
       "iptype": "jk",
       "unlock": {}
     },
     {
-      "name": "🇷🇸 RS 🇺🇸US-https1|T#57",
+      "name": "🇷🇸 RS 🇺🇸US-https1|T#52",
       "type": "http",
       "server": "212.200.119.174",
       "port": 443,
-      "delay": 537,
-      "kbps": 1265,
+      "delay": 508,
+      "kbps": 2815,
       "iptype": "jk",
       "unlock": {}
     }
