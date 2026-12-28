@@ -1,11 +1,14 @@
 proxies:
-- name: 🇺🇸 US 🇺🇸US-http1
+- name: 🇩🇪 DE 🇩🇪DE-https13
   type: http
-  server: 12.50.107.216
-  port: 80
+  server: 193.203.16.6
+  port: 443
   udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 193.203.16.6
   iptype: jk
-  country_code: US
+  country_code: DE
 - name: 🇲🇽 MX 🇲🇽MX-https1
   type: http
   server: 200.52.72.14

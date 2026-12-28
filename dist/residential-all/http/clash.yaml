@@ -1,29 +1,15 @@
 proxies:
-- name: 🇺🇸 US 🇺🇸US-http1
+- name: 🇺🇸 US 🇺🇸US-https1|T#5
   type: http
-  server: 12.50.107.216
-  port: 80
-  udp: false
-  iptype: jk
-  country_code: US
-- name: 🇺🇸 US 🇺🇸US-http2
-  type: http
-  server: 12.50.107.222
-  port: 80
-  udp: false
-  iptype: jk
-  country_code: US
-- name: 🇩🇰 DK 🇺🇸US-https1|T#34
-  type: http
-  server: 87.238.253.66
+  server: 47.149.9.211
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 87.238.253.66
+  servername: 47.149.9.211
   iptype: jk
-  country_code: DK
-- name: 🇩🇪 DE 🇺🇸US-https1|T#35
+  country_code: US
+- name: 🇩🇪 DE 🇺🇸US-https1|T#42
   type: http
   server: 198.40.90.50
   port: 443
@@ -33,17 +19,57 @@ proxies:
   servername: 198.40.90.50
   iptype: jk
   country_code: DE
-- name: 🇱🇻 LV LV-https1
+- name: 🇩🇰 DK 🇺🇸US-https1|T#43
   type: http
-  server: 89.111.28.74
+  server: 87.238.253.66
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 89.111.28.74
+  servername: 87.238.253.66
   iptype: jk
-  country_code: LV
-- name: 🇭🇺 HU 🇭🇺HU-https1
+  country_code: DK
+- name: 🇮🇹 IT 🇮🇹IT-https1
+  type: http
+  server: 195.231.110.164
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 195.231.110.164
+  iptype: jk
+  country_code: IT
+- name: 🇩🇪 DE 🇩🇪DE-https13
+  type: http
+  server: 193.203.16.6
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 193.203.16.6
+  iptype: jk
+  country_code: DE
+- name: 🇨🇷 CR CR-https1
+  type: http
+  server: 190.113.112.147
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 190.113.112.147
+  iptype: jk
+  country_code: CR
+- name: 🇮🇹 IT 🇮🇹IT-https2
+  type: http
+  server: 195.231.110.164
+  port: 8448
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 195.231.110.164
+  iptype: jk
+  country_code: IT
+- name: 🇭🇺 HU 🇭🇺HU-https3
   type: http
   server: 193.226.205.54
   port: 443
@@ -53,26 +79,6 @@ proxies:
   servername: 193.226.205.54
   iptype: jk
   country_code: HU
-- name: 🇨🇷 CR CR-https1
-  type: http
-  server: 138.118.81.189
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 138.118.81.189
-  iptype: jk
-  country_code: CR
-- name: 🇵🇱 PL 🇺🇸US-https1|T#43
-  type: http
-  server: 213.241.124.228
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 213.241.124.228
-  iptype: jk
-  country_code: PL
 - name: 🇲🇽 MX 🇲🇽MX-https1
   type: http
   server: 200.52.72.14
@@ -83,53 +89,70 @@ proxies:
   servername: 200.52.72.14
   iptype: jk
   country_code: MX
-- name: 🇮🇹 IT 🇮🇹IT-https2
+- name: 🇨🇷 CR CR-https2
   type: http
-  server: 93.63.43.131
+  server: 138.118.81.189
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 93.63.43.131
+  servername: 138.118.81.189
   iptype: jk
-  country_code: IT
-- name: 🇮🇹 IT 🇮🇹IT-https3
+  country_code: CR
+- name: 🇸🇮 SI SI-https1
   type: http
-  server: 195.231.110.164
-  port: 8448
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 195.231.110.164
-  iptype: jk
-  country_code: IT
-- name: 🇮🇹 IT 🇮🇹IT-https4
-  type: http
-  server: 195.231.110.164
+  server: 193.77.81.97
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 195.231.110.164
+  servername: 193.77.81.97
   iptype: jk
-  country_code: IT
-- name: 🇮🇹 IT 🇮🇹IT-https5
+  country_code: SI
+- name: 🇦🇷 AR 🇦🇷AR-http1
   type: http
-  server: 83.103.36.213
+  server: 45.186.23.2
+  port: 8080
+  udp: false
+  iptype: jk
+  country_code: AR
+- name: 🇨🇷 CR CR-https3
+  type: http
+  server: 190.113.112.147
+  port: 4443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 190.113.112.147
+  iptype: jk
+  country_code: CR
+- name: 🇺🇸 US 🇺🇸US-https35
+  type: http
+  server: 73.97.247.195
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 83.103.36.213
+  servername: 73.97.247.195
   iptype: jk
-  country_code: IT
-- name: 🇷🇸 RS 🇺🇸US-https1|T#52
+  country_code: US
+- name: 🇵🇱 PL 🇺🇸US-https1|T#53
   type: http
-  server: 212.200.119.174
+  server: 213.241.124.228
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 212.200.119.174
+  servername: 213.241.124.228
   iptype: jk
-  country_code: RS
+  country_code: PL
+- name: 🇸🇰 SK SK-https1
+  type: http
+  server: 195.146.134.204
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 195.146.134.204
+  iptype: jk
+  country_code: SK

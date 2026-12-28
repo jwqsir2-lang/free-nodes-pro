@@ -1,9 +1,14 @@
 [
   {
-    "tag": "🇺🇸 US 🇺🇸US-http1",
+    "tag": "🇩🇪 DE 🇩🇪DE-https13",
     "type": "http",
-    "server": "12.50.107.216",
-    "server_port": 80
+    "server": "193.203.16.6",
+    "server_port": 443,
+    "tls": {
+      "enabled": true,
+      "server_name": "193.203.16.6",
+      "insecure": true
+    }
   },
   {
     "tag": "🇲🇽 MX 🇲🇽MX-https1",
