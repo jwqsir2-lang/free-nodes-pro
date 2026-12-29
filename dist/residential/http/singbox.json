@@ -1,23 +1,12 @@
 [
   {
-    "tag": "🇩🇪 DE 🇩🇪DE-https13",
+    "tag": "🇩🇪 DE 🇩🇪DE-https7",
     "type": "http",
     "server": "193.203.16.6",
     "server_port": 443,
     "tls": {
       "enabled": true,
       "server_name": "193.203.16.6",
-      "insecure": true
-    }
-  },
-  {
-    "tag": "🇲🇽 MX 🇲🇽MX-https1",
-    "type": "http",
-    "server": "200.52.72.14",
-    "server_port": 443,
-    "tls": {
-      "enabled": true,
-      "server_name": "200.52.72.14",
       "insecure": true
     }
   }

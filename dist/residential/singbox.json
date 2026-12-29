@@ -37,7 +37,7 @@
   ],
   "outbounds": [
     {
-      "tag": "🇩🇪 DE 🇩🇪DE-https13",
+      "tag": "🇩🇪 DE 🇩🇪DE-https7",
       "type": "http",
       "server": "193.203.16.6",
       "server_port": 443,
@@ -48,25 +48,13 @@
       }
     },
     {
-      "tag": "🇲🇽 MX 🇲🇽MX-https1",
-      "type": "http",
-      "server": "200.52.72.14",
-      "server_port": 443,
-      "tls": {
-        "enabled": true,
-        "server_name": "200.52.72.14",
-        "insecure": true
-      }
-    },
-    {
       "type": "selector",
       "tag": "🚀 节点选择",
       "outbounds": [
         "⚡ 精选速度",
         "♻️ 自动测速",
         "direct",
-        "🇩🇪 DE 🇩🇪DE-https13",
-        "🇲🇽 MX 🇲🇽MX-https1"
+        "🇩🇪 DE 🇩🇪DE-https7"
       ],
       "default": "⚡ 精选速度"
     },
@@ -74,8 +62,7 @@
       "type": "urltest",
       "tag": "⚡ 精选速度",
       "outbounds": [
-        "🇩🇪 DE 🇩🇪DE-https13",
-        "🇲🇽 MX 🇲🇽MX-https1"
+        "🇩🇪 DE 🇩🇪DE-https7"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m"
@@ -84,8 +71,7 @@
       "type": "urltest",
       "tag": "♻️ 自动测速",
       "outbounds": [
-        "🇩🇪 DE 🇩🇪DE-https13",
-        "🇲🇽 MX 🇲🇽MX-https1"
+        "🇩🇪 DE 🇩🇪DE-https7"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m"

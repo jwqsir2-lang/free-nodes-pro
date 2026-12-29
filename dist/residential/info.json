@@ -1,10 +1,10 @@
 {
   "app": "FreeNodesPro v2.2 (author: 无情gg)",
-  "at": "2026-12-28 09:29:28 (jk)",
-  "total": 2,
-  "with_speed": 2,
+  "at": "2026-12-29 09:14:16 (jk)",
+  "total": 1,
+  "with_speed": 1,
   "iptype": {
-    "jk": 2
+    "jk": 1
   },
   "unlock": {
     "GPT": 0,
@@ -12,27 +12,16 @@
     "GM": 0
   },
   "regions": {
-    "DE": 1,
-    "其他": 1
+    "DE": 1
   },
   "nodes": [
     {
-      "name": "🇩🇪 DE 🇩🇪DE-https13",
+      "name": "🇩🇪 DE 🇩🇪DE-https7",
       "type": "http",
       "server": "193.203.16.6",
       "port": 443,
-      "delay": 583,
-      "kbps": 15560,
-      "iptype": "jk",
-      "unlock": {}
-    },
-    {
-      "name": "🇲🇽 MX 🇲🇽MX-https1",
-      "type": "http",
-      "server": "200.52.72.14",
-      "port": 443,
-      "delay": 437,
-      "kbps": 10175,
+      "delay": 424,
+      "kbps": 20480,
       "iptype": "jk",
       "unlock": {}
     }
