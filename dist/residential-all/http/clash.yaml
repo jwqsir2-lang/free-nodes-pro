@@ -1,5 +1,45 @@
 proxies:
-- name: 🇩🇰 DK 🇺🇸US-https1|T#24
+- name: 🇺🇸 US 🇺🇸US-https8
+  type: http
+  server: 12.221.146.147
+  port: 9443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 12.221.146.147
+  iptype: jk
+  country_code: US
+- name: 🇺🇸 US 🇺🇸US-https1|T#27
+  type: http
+  server: 47.149.9.211
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 47.149.9.211
+  iptype: jk
+  country_code: US
+- name: 🇺🇸 US 🇺🇸US-https12
+  type: http
+  server: 74.103.66.15
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 74.103.66.15
+  iptype: jk
+  country_code: US
+- name: 🇩🇪 DE 🇩🇪DE-https6
+  type: http
+  server: 193.203.16.6
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 193.203.16.6
+  iptype: jk
+  country_code: DE
+- name: 🇩🇰 DK 🇺🇸US-https1|T#39
   type: http
   server: 87.238.253.66
   port: 443
@@ -9,37 +49,17 @@ proxies:
   servername: 87.238.253.66
   iptype: jk
   country_code: DK
-- name: 🇷🇺 RU 🇷🇺RU-https2
+- name: 🇺🇸 US 🇺🇸US-https39
   type: http
-  server: 84.237.50.68
-  port: 444
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 84.237.50.68
-  iptype: jk
-  country_code: RU
-- name: 🇹🇬 TG TG-https1
-  type: http
-  server: 156.38.64.51
+  server: 74.103.66.18
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 156.38.64.51
+  servername: 74.103.66.18
   iptype: jk
-  country_code: TG
-- name: 🇷🇺 RU 🇷🇺RU-https3
-  type: http
-  server: 84.237.50.68
-  port: 8444
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 84.237.50.68
-  iptype: jk
-  country_code: RU
-- name: 🇭🇺 HU 🇭🇺HU-https1
+  country_code: US
+- name: 🇭🇺 HU 🇭🇺HU-https3
   type: http
   server: 193.226.205.54
   port: 443
@@ -49,6 +69,16 @@ proxies:
   servername: 193.226.205.54
   iptype: jk
   country_code: HU
+- name: 🇸🇮 SI SI-https1
+  type: http
+  server: 193.77.81.97
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 193.77.81.97
+  iptype: jk
+  country_code: SI
 - name: 🇮🇹 IT 🇮🇹IT-https1
   type: http
   server: 93.63.43.131
@@ -59,7 +89,27 @@ proxies:
   servername: 93.63.43.131
   iptype: jk
   country_code: IT
-- name: 🇷🇸 RS 🇺🇸US-https1|T#39
+- name: 🇮🇹 IT 🇮🇹IT-https2
+  type: http
+  server: 83.103.36.213
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 83.103.36.213
+  iptype: jk
+  country_code: IT
+- name: 🇺🇸 US 🇺🇸US-https44
+  type: http
+  server: 73.97.247.195
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 73.97.247.195
+  iptype: jk
+  country_code: US
+- name: 🇷🇸 RS 🇺🇸US-https1|T#56
   type: http
   server: 212.200.119.174
   port: 443
@@ -69,13 +119,3 @@ proxies:
   servername: 212.200.119.174
   iptype: jk
   country_code: RS
-- name: 🇿🇦 ZA 🇿🇦ZA-https4
-  type: http
-  server: 196.21.109.82
-  port: 443
-  udp: false
-  tls: true
-  skip_cert_verify: true
-  servername: 196.21.109.82
-  iptype: jk
-  country_code: ZA

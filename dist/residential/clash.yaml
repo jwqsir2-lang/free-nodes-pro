@@ -4,7 +4,7 @@ log-level: warning
 external-controller: 127.0.0.1:9090
 ipv6: false
 proxies:
-- name: 🇩🇪 DE 🇩🇪DE-https7
+- name: 🇩🇪 DE 🇩🇪DE-https6
   type: http
   server: 193.203.16.6
   port: 443
@@ -21,21 +21,21 @@ proxy-groups:
   - ⚡ 精选速度
   - ♻️ 自动测速
   - DIRECT
-  - 🇩🇪 DE 🇩🇪DE-https7
+  - 🇩🇪 DE 🇩🇪DE-https6
 - name: ⚡ 精选速度
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇩🇪 DE 🇩🇪DE-https7
+  - 🇩🇪 DE 🇩🇪DE-https6
 - name: ♻️ 自动测速
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇩🇪 DE 🇩🇪DE-https7
+  - 🇩🇪 DE 🇩🇪DE-https6
 - name: 🤖 ChatGPT
   type: select
   proxies:

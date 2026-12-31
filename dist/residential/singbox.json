@@ -37,7 +37,7 @@
   ],
   "outbounds": [
     {
-      "tag": "🇩🇪 DE 🇩🇪DE-https7",
+      "tag": "🇩🇪 DE 🇩🇪DE-https6",
       "type": "http",
       "server": "193.203.16.6",
       "server_port": 443,
@@ -54,7 +54,7 @@
         "⚡ 精选速度",
         "♻️ 自动测速",
         "direct",
-        "🇩🇪 DE 🇩🇪DE-https7"
+        "🇩🇪 DE 🇩🇪DE-https6"
       ],
       "default": "⚡ 精选速度"
     },
@@ -62,7 +62,7 @@
       "type": "urltest",
       "tag": "⚡ 精选速度",
       "outbounds": [
-        "🇩🇪 DE 🇩🇪DE-https7"
+        "🇩🇪 DE 🇩🇪DE-https6"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m"
@@ -71,7 +71,7 @@
       "type": "urltest",
       "tag": "♻️ 自动测速",
       "outbounds": [
-        "🇩🇪 DE 🇩🇪DE-https7"
+        "🇩🇪 DE 🇩🇪DE-https6"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m"

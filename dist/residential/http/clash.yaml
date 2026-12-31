@@ -1,5 +1,5 @@
 proxies:
-- name: 🇩🇪 DE 🇩🇪DE-https7
+- name: 🇩🇪 DE 🇩🇪DE-https6
   type: http
   server: 193.203.16.6
   port: 443
