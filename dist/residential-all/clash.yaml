@@ -4,14 +4,14 @@ log-level: warning
 external-controller: 127.0.0.1:9090
 ipv6: false
 proxies:
-- name: 🇺🇸 US 🇺🇸US-https1|T#5
+- name: 🇺🇸 US 🇺🇸US-https29
   type: http
-  server: 47.149.9.211
+  server: 74.103.66.18
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 47.149.9.211
+  servername: 74.103.66.18
   iptype: jk
   country_code: US
 - name: 🇭🇺 HU 🇭🇺HU-https1
@@ -24,16 +24,26 @@ proxies:
   servername: 193.226.205.54
   iptype: jk
   country_code: HU
-- name: 🇺🇸 US 🇺🇸US-https56
+- name: 🇷🇸 RS 🇺🇸US-https1|T#35
   type: http
-  server: 73.97.247.195
+  server: 212.200.119.174
   port: 443
   udp: false
   tls: true
   skip_cert_verify: true
-  servername: 73.97.247.195
+  servername: 212.200.119.174
   iptype: jk
-  country_code: US
+  country_code: RS
+- name: 🇿🇦 ZA 🇿🇦ZA-https2
+  type: http
+  server: 196.21.109.82
+  port: 443
+  udp: false
+  tls: true
+  skip_cert_verify: true
+  servername: 196.21.109.82
+  iptype: jk
+  country_code: ZA
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -41,27 +51,30 @@ proxy-groups:
   - ⚡ 精选速度
   - ♻️ 自动测速
   - DIRECT
-  - 🇺🇸 US 🇺🇸US-https1|T#5
+  - 🇺🇸 US 🇺🇸US-https29
   - 🇭🇺 HU 🇭🇺HU-https1
-  - 🇺🇸 US 🇺🇸US-https56
+  - 🇷🇸 RS 🇺🇸US-https1|T#35
+  - 🇿🇦 ZA 🇿🇦ZA-https2
 - name: ⚡ 精选速度
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸 US 🇺🇸US-https1|T#5
+  - 🇺🇸 US 🇺🇸US-https29
   - 🇭🇺 HU 🇭🇺HU-https1
-  - 🇺🇸 US 🇺🇸US-https56
+  - 🇷🇸 RS 🇺🇸US-https1|T#35
+  - 🇿🇦 ZA 🇿🇦ZA-https2
 - name: ♻️ 自动测速
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸 US 🇺🇸US-https1|T#5
+  - 🇺🇸 US 🇺🇸US-https29
   - 🇭🇺 HU 🇭🇺HU-https1
-  - 🇺🇸 US 🇺🇸US-https56
+  - 🇷🇸 RS 🇺🇸US-https1|T#35
+  - 🇿🇦 ZA 🇿🇦ZA-https2
 - name: 🤖 ChatGPT
   type: select
   proxies:

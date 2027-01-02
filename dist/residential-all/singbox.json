@@ -37,13 +37,13 @@
   ],
   "outbounds": [
     {
-      "tag": "🇺🇸 US 🇺🇸US-https1|T#5",
+      "tag": "🇺🇸 US 🇺🇸US-https29",
       "type": "http",
-      "server": "47.149.9.211",
+      "server": "74.103.66.18",
       "server_port": 443,
       "tls": {
         "enabled": true,
-        "server_name": "47.149.9.211",
+        "server_name": "74.103.66.18",
         "insecure": true
       }
     },
@@ -59,13 +59,24 @@
       }
     },
     {
-      "tag": "🇺🇸 US 🇺🇸US-https56",
+      "tag": "🇷🇸 RS 🇺🇸US-https1|T#35",
       "type": "http",
-      "server": "73.97.247.195",
+      "server": "212.200.119.174",
       "server_port": 443,
       "tls": {
         "enabled": true,
-        "server_name": "73.97.247.195",
+        "server_name": "212.200.119.174",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇿🇦 ZA 🇿🇦ZA-https2",
+      "type": "http",
+      "server": "196.21.109.82",
+      "server_port": 443,
+      "tls": {
+        "enabled": true,
+        "server_name": "196.21.109.82",
         "insecure": true
       }
     },
@@ -76,9 +87,10 @@
         "⚡ 精选速度",
         "♻️ 自动测速",
         "direct",
-        "🇺🇸 US 🇺🇸US-https1|T#5",
+        "🇺🇸 US 🇺🇸US-https29",
         "🇭🇺 HU 🇭🇺HU-https1",
-        "🇺🇸 US 🇺🇸US-https56"
+        "🇷🇸 RS 🇺🇸US-https1|T#35",
+        "🇿🇦 ZA 🇿🇦ZA-https2"
       ],
       "default": "⚡ 精选速度"
     },
@@ -86,9 +98,10 @@
       "type": "urltest",
       "tag": "⚡ 精选速度",
       "outbounds": [
-        "🇺🇸 US 🇺🇸US-https1|T#5",
+        "🇺🇸 US 🇺🇸US-https29",
         "🇭🇺 HU 🇭🇺HU-https1",
-        "🇺🇸 US 🇺🇸US-https56"
+        "🇷🇸 RS 🇺🇸US-https1|T#35",
+        "🇿🇦 ZA 🇿🇦ZA-https2"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m"
@@ -97,9 +110,10 @@
       "type": "urltest",
       "tag": "♻️ 自动测速",
       "outbounds": [
-        "🇺🇸 US 🇺🇸US-https1|T#5",
+        "🇺🇸 US 🇺🇸US-https29",
         "🇭🇺 HU 🇭🇺HU-https1",
-        "🇺🇸 US 🇺🇸US-https56"
+        "🇷🇸 RS 🇺🇸US-https1|T#35",
+        "🇿🇦 ZA 🇿🇦ZA-https2"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "5m"
